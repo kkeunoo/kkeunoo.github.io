@@ -1,137 +1,1131 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
-        <script src="/script.js"></script>
-        <link rel="stylesheet" href="/style.css">
-    </head>
-    <body>
-        <div id="main">
-            <div id="header">
-                <div class="headerTop">
-                    <div class="headerTitle">Keunuk's Portfolio</div>
-                    <nav>
-                        <ul class="navList">
-                            <li>
-                                <a href="#about">
-                                    About
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#skills">
-                                    Skills
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#archiving">
-                                    Archiving
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#projects">
-                                    Projects
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#career">
-                                    Career
-                                </a>
-                            </li>
-                        </ul>
-                    </nav>
-                </div>
-                
-                <h1>정근욱의 개발자 포트폴리오</h1>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="신입 백엔드 개발자 정근욱의 포트폴리오입니다.">
+
+    <title>정근욱 | 개발자 포트폴리오</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/common.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+    <!-- JavaScript -->
+    <script src="./assets/js/common.js" defer></script>
+    <script src="./assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+    <div class="site-wrapper">
+
+        <!-- ========================================
+             HEADER
+        ========================================= -->
+
+        <header class="site-header" id="header">
+
+            <div class="container header-inner">
+
+                <a href="#" class="header-logo">
+                    Keunuk's Portfolio
+                </a>
+
+                <button type="button"
+                        class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="메뉴 열기"
+                        aria-controls="siteNav"
+                        aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <nav class="site-nav" id="siteNav">
+
+                    <ul class="nav-list">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#career">Career</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#archiving">Archiving</a></li>
+                    </ul>
+
+                </nav>
 
             </div>
-            <div id="content">
-                <div id="about" class="contentTag">
-                    ABOUT
-                </div>
-                <div class="about">
-                    <div>
-                        <div class="aboutTitle">이름</div>
-                        <div class="aboutContent">정근욱</div>
-                    </div>   
-                    <div>
-                        <div class="aboutTitle">생년월일</div>
-                        <div class="aboutContent">96.01.19</div>
-                    </div>   
-                    <div>
-                        <div class="aboutTitle">거주지</div>
-                        <div class="aboutContent">충청남도 천안시</div>
-                    </div>   
-                    <div>
-                        <div class="aboutTitle">연락처</div>
-                        <div class="aboutContent">010-2636-7203</div>
-                    </div>   
-                    <div>
-                        <div class="aboutTitle">이메일</div>
-                        <div class="aboutContent">jkw200@naver.com</div>
-                    </div>   
-                    <div>
-                        <div class="aboutTitle">학력</div>
-                        <div class="aboutContent">학력</div>
-                    </div>   
-                </div>
-                <!-- <h1>CONTENT</h1> -->
-                <hr>
-                <div id="skills" class="contentTag">
-                    SKILLS
-                </div>
-                <div class="items">
-                    작업 스킬이 들어갈 공간
-                </div>
-                <hr>
-                <div id="archiving" class="contentTag">
-                    ARCHIVING
-                </div>
-                    <div class="items">
-                        <a class="itemsGithub"
-                        href="https://github.com/kkeunoo/humanclass"
-                        target="_blank"
-                        rel="noopener noreferrer">
 
-                            <div class="itemsGithubImg">
-                                <img src="/assets/images/github.png" alt="GitHub">
+        </header>
+
+
+        <main id="content">
+
+            <!-- ========================================
+                 INTRO
+            ========================================= -->
+
+            <section class="intro" id="intro">
+
+                <div class="container intro-inner">
+
+                    <p class="intro-role">
+                        Backend Developer
+                    </p>
+
+                    <h1>
+                        정근욱의 개발자 포트폴리오
+                    </h1>
+
+                    <p class="intro-description">
+                        배움을 구현으로, 구현을 개선으로 이어가는
+                        신입 백엔드 개발자입니다.
+                    </p>
+
+                    <div class="intro-actions">
+
+                        <a href="#projects"
+                           class="btn btn-light">
+                            프로젝트 보기
+                        </a>
+
+                        <a href="https://github.com/kkeunoo"
+                           class="btn btn-outline-light"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 ABOUT
+            ========================================= -->
+
+            <section class="section" id="about">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">ABOUT</h2>
+                    </div>
+
+                    <div class="about-intro">
+
+                        <p>
+                            안녕하세요. 신입 백엔드 개발자 정근욱입니다.
+                        </p>
+
+                        <p>
+                            정보보안을 전공하고 데이터센터 운영 및 다양한
+                            실무 경험을 거쳐 개발자의 길을 선택했습니다.
+                            새로운 기술을 배우고 직접 구현하는 과정에서
+                            즐거움을 느끼며, 기존의 기능을 더 나은 방향으로
+                            개선할 수 있는 개발자가 되고자 합니다.
+                        </p>
+
+                    </div>
+
+                    <dl class="about-grid">
+
+                        <div class="about-item">
+                            <dt>이름</dt>
+                            <dd>정근욱</dd>
+                        </div>
+
+                        <div class="about-item">
+                            <dt>지원 직무</dt>
+                            <dd>백엔드 개발자</dd>
+                        </div>
+
+                        <div class="about-item">
+                            <dt>거주지</dt>
+                            <dd>충청남도 천안시</dd>
+                        </div>
+
+                        <div class="about-item">
+                            <dt>학력</dt>
+                            <dd>정보보호 전공 전문학사</dd>
+                        </div>
+
+                        <div class="about-item">
+                            <dt>이메일</dt>
+                            <dd>
+                                <a href="mailto:jkw200@naver.com"
+                                   class="text-link">
+                                    jkw200@naver.com
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="about-item">
+                            <dt>GitHub</dt>
+                            <dd>
+                                <a href="https://github.com/kkeunoo"
+                                   class="text-link"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    github.com/kkeunoo
+                                </a>
+                            </dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 SKILLS
+            ========================================= -->
+
+            <section class="section" id="skills">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">SKILLS</h2>
+                    </div>
+
+                    <div class="skills-grid">
+
+                        <!-- Backend -->
+
+                        <article class="skill-group skill-backend">
+
+                            <h3>Backend</h3>
+
+                            <div class="tag-list">
+                                <span class="tag tag-accent">Python</span>
+                                <span class="tag tag-accent">FastAPI</span>
+                                <span class="tag">SQLAlchemy</span>
+                                <span class="tag">REST API</span>
                             </div>
 
-                            <div class="itemsGithubLink">
-                                github.com/kkeunoo/humanclass
+                            <p>
+                                FastAPI 라우터 및 REST API 구현,
+                                세션 기반 접근 제어, 외부 API 연동
+                            </p>
+
+                        </article>
+
+
+                        <!-- Database -->
+
+                        <article class="skill-group skill-database">
+
+                            <h3>Database</h3>
+
+                            <div class="tag-list">
+                                <span class="tag tag-accent">SQL</span>
+                                <span class="tag tag-accent">MariaDB</span>
+                                <span class="tag">SQLite</span>
+                                <span class="tag">ERD</span>
                             </div>
 
-                            <div class="itemsGithubText">
-                                학습 코드 저장소
+                            <p>
+                                관계형 데이터베이스 공동 설계,
+                                직접 SQL 작성 및 파라미터 바인딩,
+                                트랜잭션 처리
+                            </p>
+
+                        </article>
+
+
+                        <!-- Search -->
+
+                        <article class="skill-group skill-search">
+
+                            <h3>Search</h3>
+
+                            <div class="tag-list">
+                                <span class="tag tag-accent">Elasticsearch</span>
+                                <span class="tag">Embedding</span>
+                                <span class="tag">Vector Search</span>
+                                <span class="tag">Hybrid Search</span>
                             </div>
+
+                            <p>
+                                데이터 인덱싱, 매핑 설정,
+                                BM25·KNN 검색 및 RRF 순위 결합
+                            </p>
+
+                        </article>
+
+
+                        <!-- AI -->
+
+                        <article class="skill-group skill-ai">
+
+                            <h3>AI</h3>
+
+                            <div class="tag-list">
+                                <span class="tag">OpenAI API</span>
+                                <span class="tag">LangChain</span>
+                                <span class="tag">Gemini API</span>
+                                <span class="tag">RAG</span>
+                                <span class="tag">Prompt Engineering</span>
+                            </div>
+
+                            <p>
+                                LLM API 연동 및 프롬프트 작성,
+                                AI 지원을 통한 RAG 구현·서비스 적용 경험
+                            </p>
+
+                        </article>
+
+
+                        <!-- Frontend -->
+
+                        <article class="skill-group skill-frontend">
+
+                            <h3>Frontend</h3>
+
+                            <div class="tag-list">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Jinja2</span>
+                            </div>
+
+                            <p>
+                                웹 페이지 구성, 이벤트 처리,
+                                서버 데이터와 화면 연동
+                            </p>
+
+                        </article>
+
+
+                        <!-- Collaboration -->
+
+                        <article class="skill-group skill-collaboration">
+
+                            <h3>Collaboration</h3>
+
+                            <div class="tag-list">
+                                <span class="tag">Git</span>
+                                <span class="tag">GitHub</span>
+                                <span class="tag">SourceTree</span>
+                                <span class="tag">Miro</span>
+                                <span class="tag">draw.io</span>
+                            </div>
+
+                            <p>
+                                브랜치 기반 협업, 코드 통합,
+                                프로젝트 설계 및 문서 작성
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- 기타 기술 및 도구 -->
+
+                    <div class="additional-skills">
+
+                        <div class="additional-skill-group">
+
+                            <h3>Development Tools</h3>
+
+                            <div class="tag-list">
+                                <span class="tag">VS Code</span>
+                                <span class="tag">DBeaver</span>
+                                <span class="tag">Swagger UI</span>
+                            </div>
+
+                        </div>
+
+                        <div class="additional-skill-group">
+
+                            <h3>Additional Learning</h3>
+
+                            <div class="tag-list">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">LangGraph</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">Scikit-learn</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 PROJECTS
+            ========================================= -->
+
+            <section class="section" id="projects">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">PROJECTS</h2>
+                    </div>
+
+                    <div class="projects-list">
+
+
+                        <!-- 3차 프로젝트 : FLOWER -->
+
+                        <article class="project-card">
+
+                            <div class="project-preview">
+
+                                <!--
+                                이미지 준비 후 적용
+
+                                <img
+                                    src="./assets/images/projects/flower/main.png"
+                                    alt="FLOWER 메인 화면">
+                                -->
+
+                                <div class="project-placeholder">
+                                    FLOWER
+                                </div>
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <div class="project-meta">
+                                    <span class="badge">3차 프로젝트</span>
+                                    <span class="badge badge-accent">팀장</span>
+                                </div>
+
+                                <h3 class="project-name">FLOWER</h3>
+
+                                <p class="project-subtitle">
+                                    AI 기반 종합 여행 플랫폼
+                                </p>
+
+                                <p class="project-period">
+                                    2026.11.16 ~ 2026.12.16 · 4인 팀
+                                </p>
+
+                                <p class="project-description">
+                                    여행지 탐색과 여행 정보 공유,
+                                    AI 기반 맞춤형 여행 일정 추천 기능을
+                                    제공하는 종합 여행 웹서비스입니다.
+                                </p>
+
+                                <div class="project-features">
+
+                                    <h4>주요 담당 업무</h4>
+
+                                    <ul>
+                                        <li>
+                                            프로젝트 진행 방향 및 팀원 역할 조율
+                                        </li>
+                                        <li>
+                                            TourAPI 관광정보 수집·전처리 및 Elasticsearch 색인
+                                            (개발 당시 Git 기록 기준 48,723건)
+                                        </li>
+                                        <li>
+                                            BM25·KNN·RRF 기반 Hybrid Search 및 목록 필터링 구현
+                                        </li>
+                                        <li>
+                                            상세정보 최초 조회 시 수집·DB 저장 및 재사용
+                                        </li>
+                                        <li>
+                                            관리자 운영 기능 및 세션 기반 접근 제어 구현
+                                        </li>
+                                        <li>
+                                            여행지 등록·수정·공개 상태 변경과
+                                            Elasticsearch 검색 데이터 동기화
+                                        </li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tag-list project-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">FastAPI</span>
+                                    <span class="tag">MariaDB</span>
+                                    <span class="tag">SQLAlchemy</span>
+                                    <span class="tag">Elasticsearch</span>
+                                    <span class="tag">TourAPI</span>
+                                    <span class="tag">OpenAI API</span>
+                                    <span class="tag">Jinja2</span>
+                                </div>
+
+                                <div class="project-actions">
+
+                                    <a href="./projects/flower.html"
+                                       class="btn btn-primary">
+                                        상세 보기
+                                    </a>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            disabled>
+                                        PDF 준비 중
+                                    </button>
+
+                                    <a href="https://github.com/kkeunoo/flower-travel"
+                                    class="btn btn-outline"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 2차 프로젝트 : JAVA -->
+
+                        <article class="project-card">
+
+                            <div class="project-preview">
+
+                                <!--
+                                <img
+                                    src="./assets/images/projects/java/main.png"
+                                    alt="JAVA 메인 화면">
+                                -->
+
+                                <div class="project-placeholder">
+                                    JAVA
+                                </div>
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <div class="project-meta">
+                                    <span class="badge">2차 프로젝트</span>
+                                    <span class="badge">팀원</span>
+                                </div>
+
+                                <h3 class="project-name">JAVA</h3>
+
+                                <p class="project-subtitle">
+                                    AI 기반 건강관리 웹서비스
+                                </p>
+
+                                <p class="project-period">
+                                    2026.09.28 ~ 2026.10.21 · 4인 팀
+                                </p>
+
+                                <p class="project-description">
+                                    개인 건강정보와 운동·식단 기록을 관리하고,
+                                    검색 기반 AI 분석을 활동 계획에 연결하는 웹서비스입니다.
+                                    JAVA는 팀명이며 Python 기반으로 개발했습니다.
+                                </p>
+
+                                <div class="project-features">
+
+                                    <h4>주요 담당 업무</h4>
+
+                                    <ul>
+                                        <li>
+                                            회원 인증·계정 복구 및 세션 기반 접근 제어
+                                        </li>
+                                        <li>
+                                            관리자 권한 변경 및 회원 상태·이력 관리
+                                        </li>
+                                        <li>
+                                            고객센터 문의·FAQ 및 관리자 답변 기능 구현
+                                        </li>
+                                        <li>
+                                            신체정보 및 운동·식단 계획과 실제 기록 관리
+                                        </li>
+                                        <li>
+                                            AI 지원을 활용한 RAG 기반 건강 분석 및 추천 연계
+                                        </li>
+                                        <li>
+                                            FastAPI 공통 구조 구성, DB 공동 설계 및 기능 통합
+                                        </li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tag-list project-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">FastAPI</span>
+                                    <span class="tag">MariaDB</span>
+                                    <span class="tag">SQLAlchemy</span>
+                                    <span class="tag">Elasticsearch</span>
+                                    <span class="tag">OpenAI API</span>
+                                    <span class="tag">RAG</span>
+                                    <span class="tag">Gemini API</span>
+                                </div>
+
+                                <div class="project-actions">
+
+                                    <a href="./projects/java.html"
+                                       class="btn btn-primary">
+                                        상세 보기
+                                    </a>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            disabled>
+                                        PDF 준비 중
+                                    </button>
+
+                                    <a href="https://github.com/kkeunoo/java-healthcare"
+                                    class="btn btn-outline"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 1차 프로젝트 : CHIMPILER -->
+
+                        <article class="project-card">
+
+                            <div class="project-preview">
+
+                                <!--
+                                <img
+                                    src="./assets/images/projects/chimpiler/main.png"
+                                    alt="CHIMPILER HEALTHCARE 메인 화면">
+                                -->
+
+                                <div class="project-placeholder">
+                                    CHIMPILER HEALTHCARE
+                                </div>
+
+                            </div>
+
+                            <div class="project-content">
+
+                                <div class="project-meta">
+                                    <span class="badge">1차 프로젝트</span>
+                                    <span class="badge">팀원</span>
+                                </div>
+
+                                <h3 class="project-name">
+                                    CHIMPILER HEALTHCARE
+                                </h3>
+
+                                <p class="project-subtitle">
+                                    헬스케어 커머스 웹서비스
+                                </p>
+
+                                <p class="project-period">
+                                    2026.08.31 ~ 2026.09.15 · 3인 팀
+                                </p>
+
+                                <p class="project-description">
+                                    건강정보 기반 상품 추천과 상품 검색·구매,
+                                    재고 부족 상품의 예약구매를 제공하는
+                                    헬스케어 커머스 웹서비스입니다.
+                                </p>
+
+                                <div class="project-features">
+
+                                    <h4>주요 담당 업무</h4>
+
+                                    <ul>
+                                        <li>
+                                            데이터베이스 공동 설계 및 ERD 작성
+                                        </li>
+                                        <li>
+                                            상품 목록·검색·상세 조회 및 리뷰·신고 구현
+                                        </li>
+                                        <li>
+                                            장바구니 CRUD 및 재고 범위 검증
+                                        </li>
+                                        <li>
+                                            주문·모의 결제 및 재고 차감 기능 구현
+                                        </li>
+                                        <li>
+                                            예약 신청·취소·대기 순번 및 구매 전환 구현
+                                        </li>
+                                        <li>
+                                            건강 키워드 기반 상품 추천 및 공통 코드 통합
+                                        </li>
+                                    </ul>
+
+                                </div>
+
+                                <div class="tag-list project-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">FastAPI</span>
+                                    <span class="tag">MySQL</span>
+                                    <span class="tag">SQLAlchemy</span>
+                                    <span class="tag">Jinja2</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">Gemini API</span>
+                                </div>
+
+                                <div class="project-actions">
+
+                                    <a href="./projects/chimpiler.html"
+                                       class="btn btn-primary">
+                                        상세 보기
+                                    </a>
+
+                                    <button type="button"
+                                            class="btn btn-outline"
+                                            disabled>
+                                        PDF 준비 중
+                                    </button>
+
+                                    <a href="https://github.com/kkeunoo/chimpiler-healthcare"
+                                    class="btn btn-outline"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        GitHub
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 CAREER
+            ========================================= -->
+
+            <section class="section" id="career">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">CAREER</h2>
+                    </div>
+
+                    <p class="career-description">
+                        개발 직무 이전 다양한 실무 환경에서
+                        업무 개선, 문제 해결, 고객 대응 및
+                        조직 내 협업 경험을 쌓았습니다.
+                    </p>
+
+                    <div class="career-list">
+
+
+                        <!-- 젠바디 -->
+
+                        <article class="career-item">
+
+                            <div class="career-period">
+                                2025.04 ~ 2025.09
+                            </div>
+
+                            <div class="career-content">
+
+                                <h3>젠바디</h3>
+
+                                <p class="career-role">
+                                    총무 및 IT 자산 관리
+                                </p>
+
+                                <ul class="career-duties">
+                                    <li>사내 IT 자산 및 전산 장비 관리</li>
+                                    <li>비품 및 자산 관리</li>
+                                    <li>사내 운영 지원 및 총무 업무</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 엔이에스 -->
+
+                        <article class="career-item">
+
+                            <div class="career-period">
+                                2023.07 ~ 2025.03
+                            </div>
+
+                            <div class="career-content">
+
+                                <h3>엔이에스</h3>
+
+                                <p class="career-role">
+                                    천안 KT CDC 데이터센터 운영
+                                </p>
+
+                                <ul class="career-duties">
+                                    <li>데이터센터 24시간 모니터링</li>
+                                    <li>하드웨어 장애 및 긴급 상황 대응</li>
+                                    <li>시스템 로그 확인 및 고객 요청 처리</li>
+                                    <li>장애 유형별 대응 매뉴얼 작성</li>
+                                    <li>신입 직원 업무 교육 및 인수인계</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 깨비농장 -->
+
+                        <article class="career-item">
+
+                            <div class="career-period">
+                                2021.05 ~ 2023.05
+                            </div>
+
+                            <div class="career-content">
+
+                                <h3>깨비농장</h3>
+
+                                <p class="career-role">
+                                    고객지원 및 운영 관리
+                                </p>
+
+                                <ul class="career-duties">
+                                    <li>ERP를 활용한 업무 및 데이터 관리</li>
+                                    <li>고객지원 및 주문 관리</li>
+                                    <li>물류 및 재고 관련 업무</li>
+                                    <li>업무 조율 및 운영 지원</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 와이케이리테일 -->
+
+                        <article class="career-item">
+
+                            <div class="career-period">
+                                2019.08 ~ 2021.02
+                            </div>
+
+                            <div class="career-content">
+
+                                <h3>와이케이리테일</h3>
+
+                                <p class="career-role">
+                                    매장 매니저
+                                </p>
+
+                                <ul class="career-duties">
+                                    <li>매장 운영 및 직원 관리</li>
+                                    <li>고객 응대 및 판매 관리</li>
+                                    <li>상품 및 재고 관리</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="career-item">
+
+                            <div class="career-period">
+                                2016.04 ~ 2017.08
+                            </div>
+
+                            <div class="career-content">
+
+                                <h3>와이케이리테일</h3>
+
+                                <p class="career-role">
+                                    매장 직원
+                                </p>
+
+                                <ul class="career-duties">
+                                    <li>고객 응대 및 상품 판매</li>
+                                    <li>상품 및 매장 관리</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 EDUCATION
+            ========================================= -->
+
+            <section class="section" id="education">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">EDUCATION</h2>
+                    </div>
+
+                    <div class="education-list">
+
+
+                        <!-- 국비교육 -->
+
+                        <article class="education-item">
+
+                            <div class="education-period">
+                                2026.06.29 ~ 2026.12.22
+                            </div>
+
+                            <div class="education-content">
+
+                                <h3>휴먼교육센터</h3>
+
+                                <p class="education-name">
+                                    (AI 전문인력 양성) AI Agent·RAG 기반
+                                    지능형 서비스 개발 프로젝트 과정
+                                </p>
+
+                                <p class="education-description">
+                                    총 968시간 · 수료 예정
+                                </p>
+
+                                <ul class="education-details">
+                                    <li>Python 기반 백엔드 웹 개발</li>
+                                    <li>관계형 데이터베이스 및 SQL</li>
+                                    <li>Elasticsearch 검색 및 데이터 처리</li>
+                                    <li>LLM API, LangChain, LangGraph 및 RAG</li>
+                                    <li>Git 기반 협업 및 팀 프로젝트 3회</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 프롬프트 교육 -->
+
+                        <article class="education-item">
+
+                            <div class="education-period">
+                                2026.09.07 ~ 2026.09.19
+                            </div>
+
+                            <div class="education-content">
+
+                                <h3>휴먼교육센터</h3>
+
+                                <p class="education-name">
+                                    ChatGPT(챗GPT)활용 프롬프트 개발자 스타트 과정
+                                </p>
+
+                                <p class="education-description">
+                                    총 39시간 · 수료
+                                </p>
+
+                                <ul class="education-details">
+                                    <li>프롬프트 설계 및 응답 개선</li>
+                                    <li>One-shot, Few-shot, Persona 활용</li>
+                                    <li>생성형 AI 기반 콘텐츠 제작</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- 학력 -->
+
+                        <article class="education-item">
+
+                            <div class="education-period">
+                                2014.03 ~ 2016.02
+                            </div>
+
+                            <div class="education-content">
+
+                                <h3>한국IT직업전문학교</h3>
+
+                                <p class="education-name">
+                                    정보보안 계열 · 컴퓨터보안 전공
+                                </p>
+
+                                <p class="education-description">
+                                    정보보호 전공 공업전문학사
+                                </p>
+
+                                <ul class="education-details">
+                                    <li>네트워크 및 정보보안 관련 학습</li>
+                                    <li>학점은행제 전문학사 학위 취득</li>
+                                </ul>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ========================================
+                 ARCHIVING
+            ========================================= -->
+
+            <section class="section" id="archiving">
+
+                <div class="container">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">ARCHIVING</h2>
+                    </div>
+
+                    <div class="archive-grid">
+
+
+                        <!-- GitHub 프로필 -->
+
+                        <a href="https://github.com/kkeunoo"
+                           class="card archive-card"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="./assets/images/common/github.png"
+                                 class="archive-logo"
+                                 alt="GitHub">
+
+                            <h3>GitHub Profile</h3>
+
+                            <span class="archive-address">
+                                github.com/kkeunoo
+                            </span>
+
+                            <p>
+                                개발자 프로필과 팀 프로젝트 공개 저장소,
+                                개발 기여 내역 및 기술 문서를 확인할 수 있습니다.
+                            </p>
 
                         </a>
+
+
+                        <!-- 학습 저장소 -->
+
+                        <a href="https://github.com/kkeunoo/humanclass"
+                           class="card archive-card"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <img src="./assets/images/common/github.png"
+                                 class="archive-logo"
+                                 alt="GitHub">
+
+                            <h3>Learning Repository</h3>
+
+                            <span class="archive-address">
+                                github.com/kkeunoo/humanclass
+                            </span>
+
+                            <p>
+                                교육 과정에서 학습한 코드와
+                                실습 내용을 정리한 저장소입니다.
+                            </p>
+
+                        </a>
+
                     </div>
-                <hr>
-                <div id="projects" class="contentTag">
-                    PROJECTS
+
                 </div>
-                <div class="items">
-                    <div>1차 프로젝트</div>
-                    <div>2차 프로젝트</div>
-                    <div>3차 프로젝트</div>
-                    <div>4차 프로젝트</div>
+
+            </section>
+
+
+            <!-- ========================================
+                 CONTACT
+            ========================================= -->
+
+            <section class="section" id="contact">
+
+                <div class="container contact-inner">
+
+                    <div class="section-heading">
+                        <h2 class="section-title">CONTACT</h2>
+                    </div>
+
+                    <div class="contact-links">
+
+                        <a href="mailto:jkw200@naver.com"
+                           class="text-link">
+                            jkw200@naver.com
+                        </a>
+
+                        <span class="contact-divider">|</span>
+
+                        <a href="https://github.com/kkeunoo"
+                           class="text-link"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                    </div>
+
                 </div>
-                <hr>
-                <div id="career" class="contentTag">
-                    Career
-                </div>
-                <div class="items">
-                    경력이 들어갈 공간
-                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ========================================
+             FOOTER
+        ========================================= -->
+
+        <footer class="site-footer">
+
+            <div class="container footer-inner">
+                <p>
+                    &copy; 2026. Jeong Keunuk. All rights reserved.
+                </p>
             </div>
-            <div id="footer">
-                &copy; 2026. Jeong Keunuk. All rights reserved.
-            </div>
-            <div id="topBtn">
-                <!-- <img src="/assets/images/scroll_top.png"> -->
-            </div>
-        </div>
-    </body>
+
+        </footer>
+
+
+        <!-- 상단 이동 버튼 -->
+
+        <button type="button"
+                class="back-to-top"
+                id="topBtn"
+                aria-label="페이지 상단으로 이동">
+        </button>
+
+    </div>
+
+</body>
+
 </html>

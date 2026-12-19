@@ -1,0 +1,1364 @@
+/* ========================================
+   01. INTRO
+======================================== */
+
+.intro {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    text-align: center;
+}
+
+.intro-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 300px;
+
+    padding-top: 45px;
+    padding-bottom: 65px;
+}
+
+.intro-role {
+    margin-bottom: 12px;
+
+    font-family: var(--font-title);
+    font-size: 1rem;
+    font-weight: 500;
+
+    color: var(--color-text-light);
+}
+
+.intro h1 {
+    font-family: var(--font-heading);
+    font-size: 2.25rem;
+    font-weight: 700;
+
+    letter-spacing: -0.04em;
+    line-height: 1.5;
+}
+
+.intro-description {
+    margin-top: 18px;
+
+    font-size: 1rem;
+    line-height: 1.8;
+
+    color: #D1D5DB;
+}
+
+.intro-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.intro-actions .btn {
+    min-width: 120px;
+}
+
+
+/* ========================================
+   02. SECTION
+======================================== */
+
+#content > .section {
+    position: relative;
+
+    border-top: none;
+}
+
+/* 영역 사이 구분선 */
+
+#content > .section + .section::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: var(--container-padding);
+    right: var(--container-padding);
+
+    height: 1px;
+
+    background-color: var(--color-border);
+}
+
+#content .section-heading {
+    margin-bottom: 40px;
+}
+
+#content .section-title {
+    font-family: var(--font-title);
+    font-size: 2.25rem;
+    font-weight: 700;
+
+    letter-spacing: -0.035em;
+}
+
+
+/* ========================================
+   03. ABOUT
+======================================== */
+
+.about-intro {
+    max-width: 740px;
+
+    margin: 0 auto 42px;
+
+    text-align: center;
+}
+
+.about-intro p {
+    font-size: 1rem;
+    line-height: 1.9;
+
+    color: var(--color-text-muted);
+}
+
+.about-intro p:first-child {
+    margin-bottom: 14px;
+
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+
+/* 기본 정보 */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    column-gap: 32px;
+    row-gap: 32px;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+.about-item {
+    min-width: 0;
+
+    text-align: center;
+}
+
+.about-item dt {
+    margin-bottom: 8px;
+
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+.about-item dd {
+    font-size: 0.95rem;
+    font-weight: 400;
+
+    color: var(--color-text-muted);
+
+    overflow-wrap: anywhere;
+}
+
+.about-item dd a {
+    font-weight: 400;
+}
+
+
+/* ========================================
+   04. SKILLS
+======================================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    column-gap: 40px;
+    row-gap: 36px;
+}
+
+
+/* 기술 분야 */
+
+.skill-group {
+    min-width: 0;
+
+    padding-bottom: 24px;
+
+    border-bottom: 1px solid var(--color-border);
+
+    /* 분야별 색상이 없는 경우 기본값 */
+
+    --skill-bg: #F3F4F6;
+    --skill-border: #DFE2E6;
+    --skill-text: #4B5563;
+}
+
+.skill-group h3 {
+    margin-bottom: 16px;
+
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+.skill-group .tag-list {
+    margin-bottom: 14px;
+}
+
+.skill-group p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--color-text-muted);
+}
+
+
+/* ----------------------------------------
+   기술 분야별 색상
+---------------------------------------- */
+
+/* Backend */
+
+.skill-backend {
+    --skill-bg: #F0F4FA;
+    --skill-border: #D5E0EF;
+    --skill-text: #355477;
+}
+
+/* Database */
+
+.skill-database {
+    --skill-bg: #EFF6F1;
+    --skill-border: #D5E5DA;
+    --skill-text: #3D6B4F;
+}
+
+/* Search */
+
+.skill-search {
+    --skill-bg: #FBF6EB;
+    --skill-border: #EADFC5;
+    --skill-text: #82652F;
+}
+
+/* AI */
+
+.skill-ai {
+    --skill-bg: #F4F0FA;
+    --skill-border: #E2D8EF;
+    --skill-text: #70558C;
+}
+
+/* Frontend */
+
+.skill-frontend {
+    --skill-bg: #EDF6FA;
+    --skill-border: #D2E5EE;
+    --skill-text: #37677D;
+}
+
+/* Collaboration */
+
+.skill-collaboration {
+    --skill-bg: #F3F4F6;
+    --skill-border: #DFE2E6;
+    --skill-text: #4B5563;
+}
+
+
+/* ----------------------------------------
+   기술 태그 공통 디자인
+---------------------------------------- */
+
+#skills .tag {
+    padding: 5px 10px;
+
+    font-size: 0.82rem;
+    font-weight: 500;
+
+    border-radius: 4px;
+}
+
+
+/* 주요 기술과 일반 기술 디자인 통일 */
+
+#skills .skill-group .tag,
+#skills .skill-group .tag-accent {
+    background-color: var(--skill-bg);
+
+    border: 1px solid var(--skill-border);
+
+    color: var(--skill-text);
+
+    font-weight: 500;
+
+    cursor: default;
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
+}
+
+
+/* 기술 태그 Hover */
+
+#skills .skill-group .tag:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ----------------------------------------
+   개발 도구 및 추가 학습
+---------------------------------------- */
+
+.additional-skills {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 36px;
+
+    margin-top: 28px;
+    padding: 24px 28px;
+
+    background-color: #F7F8FA;
+
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-md);
+}
+
+.additional-skill-group {
+    min-width: 0;
+}
+
+.additional-skill-group h3 {
+    margin-bottom: 14px;
+
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+.additional-skill-group .tag {
+    background-color: #FFFFFF;
+
+    cursor: default;
+
+    transition: transform 0.2s ease;
+}
+
+.additional-skill-group .tag:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   05. PROJECTS
+======================================== */
+
+.projects-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+
+/* ----------------------------------------
+   프로젝트 카드
+---------------------------------------- */
+
+.project-card {
+    display: grid;
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    align-items: start;
+
+    gap: 28px;
+    padding: 24px;
+
+    background-color: var(--color-white);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* ----------------------------------------
+   프로젝트 카드 Hover
+
+   마우스를 사용하는 환경에서만 적용
+---------------------------------------- */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .project-card:hover {
+        transform: translateY(-3px);
+
+        border-color: #C5CBD1;
+
+        box-shadow: var(--shadow-md);
+    }
+
+}
+
+
+/* ----------------------------------------
+   프로젝트 스크롤 등장 애니메이션
+
+   JavaScript에서 클래스 추가 시 동작
+   기본 상태에서는 모든 콘텐츠 표시
+---------------------------------------- */
+
+.project-card.is-reveal-pending {
+    opacity: 0;
+
+    transform: translateY(18px);
+
+    transition:
+        opacity 0.45s ease,
+        transform 0.45s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.project-card.is-reveal-pending.is-visible {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* ----------------------------------------
+   프로젝트 실행 화면
+---------------------------------------- */
+
+.project-preview {
+    width: 100%;
+
+    overflow: hidden;
+
+    background-color: var(--color-background-sub);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.project-preview img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: contain;
+
+    background-color: var(--color-background-sub);
+}
+
+
+/* 이미지 준비 전 임시 영역 */
+
+.project-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    padding: 24px;
+
+    background-color: #F3F4F6;
+
+    font-family: var(--font-title);
+    font-size: 1.4rem;
+    font-weight: 700;
+
+    color: #64748B;
+
+    text-align: center;
+}
+
+
+/* ----------------------------------------
+   프로젝트 기본 정보
+---------------------------------------- */
+
+.project-content {
+    min-width: 0;
+}
+
+.project-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.project-name {
+    font-family: var(--font-title);
+    font-size: 1.8rem;
+    font-weight: 700;
+
+    letter-spacing: -0.035em;
+    line-height: 1.4;
+
+    color: var(--color-primary);
+}
+
+.project-subtitle {
+    margin-top: 5px;
+
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+
+    color: var(--color-primary);
+}
+
+.project-period {
+    margin-top: 7px;
+
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 500;
+
+    font-variant-numeric: tabular-nums;
+
+    color: var(--color-text-muted);
+}
+
+.project-description {
+    margin-top: 14px;
+
+    font-size: 0.95rem;
+    line-height: 1.75;
+
+    color: var(--color-text-muted);
+}
+
+
+/* ----------------------------------------
+   주요 담당 업무
+
+   별도 클릭 없이 항상 표시
+---------------------------------------- */
+
+.project-features {
+    margin-top: 18px;
+    padding-top: 14px;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.project-features h4 {
+    margin-bottom: 8px;
+
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+.project-features ul {
+    padding-left: 18px;
+
+    list-style: disc;
+}
+
+.project-features li {
+    padding-left: 2px;
+
+    font-size: 0.9rem;
+    line-height: 1.7;
+
+    color: var(--color-text);
+}
+
+.project-features li + li {
+    margin-top: 3px;
+}
+
+.project-features li::marker {
+    color: #9CA3AF;
+}
+
+
+/* ----------------------------------------
+   프로젝트 기술 스택
+---------------------------------------- */
+
+.project-tags {
+    margin-top: 18px;
+}
+
+.project-tags .tag {
+    background-color: #F8F9FA;
+
+    font-size: 0.78rem;
+}
+
+
+/* ----------------------------------------
+   프로젝트 링크
+---------------------------------------- */
+
+.project-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.project-actions .btn {
+    min-width: 100px;
+}
+
+
+/* ========================================
+   06. CAREER
+======================================== */
+
+.career-description {
+    max-width: 760px;
+
+    margin: 0 auto 36px;
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+
+    color: var(--color-text-muted);
+
+    text-align: center;
+}
+
+.career-list {
+    max-width: 940px;
+
+    margin: 0 auto;
+}
+
+
+/* 개별 경력 */
+
+.career-item {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    gap: 32px;
+    padding: 26px 0;
+}
+
+.career-item:first-child {
+    padding-top: 0;
+}
+
+.career-item:last-child {
+    padding-bottom: 0;
+}
+
+.career-item + .career-item {
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* 근무 기간 */
+
+.career-period {
+    padding-top: 4px;
+
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    font-variant-numeric: tabular-nums;
+
+    color: var(--color-text-muted);
+}
+
+
+/* 회사명 */
+
+.career-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+
+/* 직무 */
+
+.career-role {
+    margin-top: 5px;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    color: #4B5563;
+}
+
+
+/* 주요 업무 */
+
+.career-duties {
+    margin-top: 12px;
+    padding-left: 18px;
+
+    list-style: disc;
+}
+
+.career-duties li {
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--color-text-muted);
+}
+
+.career-duties li + li {
+    margin-top: 3px;
+}
+
+.career-duties li::marker {
+    color: #9CA3AF;
+}
+
+
+/* ========================================
+   07. EDUCATION
+======================================== */
+
+.education-list {
+    max-width: 940px;
+
+    margin: 0 auto;
+}
+
+
+/* 개별 교육 이력 */
+
+.education-item {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    gap: 32px;
+    padding: 26px 0;
+}
+
+.education-item:first-child {
+    padding-top: 0;
+}
+
+.education-item:last-child {
+    padding-bottom: 0;
+}
+
+.education-item + .education-item {
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* 교육 기간 */
+
+.education-period {
+    padding-top: 4px;
+
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    font-variant-numeric: tabular-nums;
+
+    color: var(--color-text-muted);
+}
+
+
+/* 교육기관명 */
+
+.education-content h3 {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+
+/* 교육 과정명 */
+
+.education-name {
+    margin-top: 5px;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    color: #4B5563;
+}
+
+.education-description {
+    margin-top: 5px;
+
+    font-size: 0.9rem;
+
+    color: var(--color-text-muted);
+}
+
+
+/* 교육 세부 내용 */
+
+.education-details {
+    margin-top: 12px;
+    padding-left: 18px;
+
+    list-style: disc;
+}
+
+.education-details li {
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--color-text-muted);
+}
+
+.education-details li + li {
+    margin-top: 3px;
+}
+
+.education-details li::marker {
+    color: #9CA3AF;
+}
+
+
+/* ========================================
+   08. ARCHIVING
+======================================== */
+
+.archive-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+
+    max-width: 760px;
+
+    margin: 0 auto;
+}
+
+
+/* GitHub 카드 */
+
+.archive-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    min-height: 200px;
+
+    gap: 10px;
+    padding: 28px;
+
+    background-color: var(--color-white);
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        transform var(--transition),
+        background-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.archive-card:hover {
+    background-color: #F8F9FA;
+
+    box-shadow: var(--shadow-md);
+
+    transform: translateY(-3px);
+}
+
+
+/* GitHub 로고 */
+
+.archive-logo {
+    width: 100px;
+    height: auto;
+
+    margin-bottom: 6px;
+}
+
+.archive-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+
+/* GitHub 주소 */
+
+.archive-address {
+    max-width: 100%;
+
+    font-family: var(--font-code);
+    font-size: 0.85rem;
+    font-weight: 400;
+
+    color: var(--color-accent);
+
+    overflow-wrap: anywhere;
+}
+
+.archive-card:hover .archive-address {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.archive-card p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+
+    color: var(--color-text-muted);
+}
+
+
+/* ========================================
+   09. CONTACT
+======================================== */
+
+.contact-inner {
+    text-align: center;
+}
+
+#contact .section-heading {
+    margin-bottom: 24px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    font-size: 0.95rem;
+}
+
+.contact-divider {
+    color: #D1D5DB;
+}
+
+
+/* ========================================
+   10. RESPONSIVE - TABLET
+   1024px 이하
+======================================== */
+
+@media (max-width: 1024px) {
+
+    /* INTRO */
+
+    .intro h1 {
+        font-size: 2rem;
+    }
+
+
+    /* ABOUT */
+
+    .about-grid {
+        column-gap: 28px;
+    }
+
+
+    /* SKILLS */
+
+    .skills-grid {
+        column-gap: 24px;
+        row-gap: 28px;
+    }
+
+    .additional-skills {
+        gap: 24px;
+        padding: 22px 24px;
+    }
+
+
+    /* PROJECTS */
+
+    .project-card {
+        grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+
+        gap: 24px;
+        padding: 22px;
+    }
+
+    .project-name {
+        font-size: 1.6rem;
+    }
+
+
+    /* CAREER & EDUCATION */
+
+    .career-item,
+    .education-item {
+        grid-template-columns: 180px minmax(0, 1fr);
+
+        gap: 24px;
+    }
+
+}
+
+
+/* ========================================
+   11. RESPONSIVE - MOBILE
+   768px 이하
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* INTRO */
+
+    .intro-inner {
+        min-height: 260px;
+
+        padding-top: 36px;
+        padding-bottom: 44px;
+    }
+
+    .intro-role {
+        font-size: 0.9rem;
+    }
+
+    .intro h1 {
+        font-size: 1.75rem;
+    }
+
+    .intro-description {
+        font-size: 0.95rem;
+    }
+
+    .intro-actions {
+        margin-top: 22px;
+    }
+
+
+    /* SECTION */
+
+    #content .section-heading {
+        margin-bottom: 28px;
+    }
+
+    #content .section-title {
+        font-size: 1.85rem;
+    }
+
+
+    /* ABOUT */
+
+    .about-intro {
+        margin-bottom: 30px;
+    }
+
+    .about-intro p {
+        font-size: 0.95rem;
+    }
+
+    .about-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        column-gap: 24px;
+        row-gap: 24px;
+    }
+
+
+    /* SKILLS */
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 24px;
+    }
+
+    .skill-group {
+        padding-bottom: 20px;
+    }
+
+    .skill-group h3 {
+        font-size: 1.15rem;
+    }
+
+    .additional-skills {
+        gap: 20px;
+        padding: 20px;
+    }
+
+
+    /* PROJECTS */
+
+    .projects-list {
+        gap: 20px;
+    }
+
+    .project-card {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .project-preview img,
+    .project-placeholder {
+        aspect-ratio: 16 / 9;
+    }
+
+    .project-name {
+        font-size: 1.6rem;
+    }
+
+    .project-actions .btn {
+        min-width: 90px;
+    }
+
+
+    /* CAREER & EDUCATION */
+
+    .career-item,
+    .education-item {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 8px;
+        padding: 22px 0;
+    }
+
+    .career-period,
+    .education-period {
+        padding-top: 0;
+
+        font-size: 0.85rem;
+    }
+
+    .career-content h3,
+    .education-content h3 {
+        font-size: 1.2rem;
+    }
+
+
+    /* ARCHIVING */
+
+    .archive-grid {
+        gap: 16px;
+    }
+
+    .archive-card {
+        min-height: 180px;
+
+        padding: 22px;
+    }
+
+}
+
+
+/* ========================================
+   12. RESPONSIVE - SMALL MOBILE
+   480px 이하
+======================================== */
+
+@media (max-width: 480px) {
+
+    /* INTRO */
+
+    .intro h1 {
+        font-size: 1.5rem;
+    }
+
+    .intro-description {
+        font-size: 0.9rem;
+    }
+
+
+    /* SECTION */
+
+    #content .section-title {
+        font-size: 1.65rem;
+    }
+
+
+    /* ABOUT */
+
+    .about-grid {
+        column-gap: 16px;
+        row-gap: 22px;
+    }
+
+    .about-item dt {
+        font-size: 0.95rem;
+    }
+
+    .about-item dd {
+        font-size: 0.85rem;
+    }
+
+
+    /* SKILLS */
+
+    .skills-grid,
+    .additional-skills {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .skill-group h3 {
+        margin-bottom: 12px;
+    }
+
+    .additional-skills {
+        padding: 18px;
+    }
+
+
+    /* PROJECTS */
+
+    .project-card {
+        gap: 18px;
+        padding: 16px;
+    }
+
+    .project-name {
+        font-size: 1.4rem;
+    }
+
+    .project-placeholder {
+        font-size: 1.1rem;
+    }
+
+    .project-subtitle {
+        font-size: 1rem;
+    }
+
+    .project-actions {
+        gap: 6px;
+    }
+
+    .project-actions .btn {
+        flex: 1 1 auto;
+
+        min-width: 0;
+    }
+
+
+    /* ARCHIVING */
+
+    .archive-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .archive-card {
+        min-height: 160px;
+
+        padding: 24px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-links {
+        gap: 12px;
+
+        font-size: 0.9rem;
+    }
+
+}
+
+
+/* ========================================
+   13. RESPONSIVE - EXTRA SMALL MOBILE
+   360px 이하
+======================================== */
+
+@media (max-width: 360px) {
+
+    /* 프로젝트 버튼 2열 구성 */
+
+    .project-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 6px;
+    }
+
+    /* 버튼 공통 설정 */
+
+    .project-actions .btn {
+        width: 100%;
+        min-width: 0;
+
+        padding-left: 8px;
+        padding-right: 8px;
+
+        text-align: center;
+    }
+
+    /* 상세 보기 버튼은 전체 너비 사용 */
+
+    .project-actions .btn-primary {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* ========================================
+   14. ACCESSIBILITY
+
+   운영체제에서 애니메이션 감소를
+   설정한 사용자를 위한 처리
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .project-card,
+    .project-card.is-reveal-pending,
+    .project-card.is-reveal-pending.is-visible,
+    .archive-card,
+    #skills .tag {
+        transition: none;
+
+        opacity: 1;
+
+        transform: none;
+    }
+
+    .project-card:hover,
+    .archive-card:hover,
+    #skills .tag:hover {
+        transform: none;
+    }
+
+}

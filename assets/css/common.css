@@ -1,0 +1,988 @@
+/* ========================================
+   01. FONT
+======================================== */
+
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+@import url('https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css');
+
+@import url('https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.0/packages/wanted-sans/fonts/webfonts/variable/complete/WantedSansVariable.min.css');
+
+
+/* ========================================
+   02. CSS VARIABLES
+   공통 색상, 폰트, 크기 설정
+======================================== */
+
+:root {
+
+    /* Font */
+
+    --font-body: 'Pretendard', sans-serif;
+    --font-title: 'Wanted Sans Variable', 'Pretendard', sans-serif;
+    --font-heading: 'SUIT Variable', 'Pretendard', sans-serif;
+    --font-code: 'Consolas', monospace;
+
+
+    /* Color */
+
+    --color-primary: #252A30;
+    --color-accent: #2563EB;
+
+    --color-white: #FFFFFF;
+
+    --color-background: #FFFFFF;
+    --color-background-sub: #F8F9FA;
+
+    --color-text: #333333;
+    --color-text-muted: #6B7280;
+    --color-text-light: #CBD5E1;
+
+    --color-border: #E0E0E0;
+
+    --color-accent-soft: #F0F5FF;
+    --color-accent-light: #D5E2F5;
+
+
+    /* Layout */
+
+    --container-width: 1200px;
+    --container-padding: 32px;
+
+    --header-height: 70px;
+    --section-padding: 56px;
+
+
+    /* Border Radius */
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-full: 999px;
+
+
+    /* Shadow */
+
+    --shadow-sm: 0 2px 5px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.09);
+
+
+    /* Transition */
+
+    --transition-fast: 0.15s ease;
+    --transition: 0.25s ease;
+}
+
+
+/* ========================================
+   03. RESET
+   브라우저 기본 스타일 초기화
+======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-height) + 24px);
+}
+
+body {
+    min-width: 0;
+    min-height: 100vh;
+
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    word-break: keep-all;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+dl,
+dt,
+dd {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+
+    max-width: 100%;
+    height: auto;
+}
+
+pre,
+code {
+    font-family: var(--font-code);
+}
+
+hr {
+    margin: 0;
+
+    border: 0;
+    border-top: 1px solid var(--color-border);
+}
+
+
+/* ========================================
+   04. TYPOGRAPHY
+   제목 및 텍스트 공통 스타일
+======================================== */
+
+h1,
+h2 {
+    font-family: var(--font-title);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+strong {
+    font-weight: 700;
+}
+
+.text-muted {
+    color: var(--color-text-muted);
+}
+
+.text-accent {
+    color: var(--color-accent);
+}
+
+.text-center {
+    text-align: center;
+}
+
+
+/* ========================================
+   05. LAYOUT
+   전체 페이지 및 콘텐츠 너비
+======================================== */
+
+#main,
+.site-wrapper {
+    width: 100%;
+    max-width: var(--container-width);
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    margin: 0 auto;
+}
+
+main,
+#content {
+    flex: 1;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+
+    margin: 0 auto;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+}
+
+
+/* ========================================
+   06. HEADER
+   상단 네비게이션
+======================================== */
+
+.site-header,
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.header-inner,
+.headerTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: var(--header-height);
+
+    gap: 24px;
+}
+
+
+/* 사이트 이름 */
+
+.header-logo,
+.headerTitle {
+    flex-shrink: 0;
+
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    letter-spacing: -0.03em;
+}
+
+.header-logo:hover {
+    color: var(--color-text-light);
+}
+
+
+/* 네비게이션 메뉴 */
+
+.nav-list,
+.navList {
+    display: flex;
+    align-items: center;
+
+    gap: 26px;
+}
+
+.nav-list li,
+.navList li {
+    position: relative;
+}
+
+.nav-list a,
+.navList a {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 6px 0;
+
+    color: var(--color-white);
+
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition: color var(--transition);
+}
+
+
+/* 메뉴 밑줄 효과 */
+
+.nav-list a::after,
+.navList a::after {
+    content: "";
+
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    height: 1px;
+
+    background-color: var(--color-white);
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: transform var(--transition);
+}
+
+.nav-list a:hover::after,
+.navList a:hover::after,
+.nav-list a.is-active::after,
+.navList a.is-active::after {
+    transform: scaleX(1);
+}
+
+.nav-list a:hover,
+.navList a:hover {
+    color: var(--color-text-light);
+}
+
+
+/* ========================================
+   07. MOBILE MENU
+   모바일 메뉴 버튼
+======================================== */
+
+.menu-toggle {
+    display: none;
+
+    width: 40px;
+    height: 40px;
+
+    padding: 8px;
+
+    background: none;
+    border: 0;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: var(--color-white);
+
+    transition: transform var(--transition);
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.2s ease,
+        background-color 0.3s ease;
+
+}
+
+.menu-toggle span + span {
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   08. SECTION
+   콘텐츠 영역 공통 스타일
+======================================== */
+
+.section {
+    padding: var(--section-padding) 0;
+}
+
+.section + .section {
+    border-top: 1px solid var(--color-border);
+}
+
+.section-alt {
+    background-color: var(--color-background-sub);
+}
+
+
+/* 섹션 제목 */
+
+.section-heading {
+    margin-bottom: 36px;
+
+    text-align: center;
+}
+
+.section-title,
+.contentTag {
+    color: var(--color-primary);
+
+    font-family: var(--font-title);
+    font-size: 2rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+    letter-spacing: -0.025em;
+}
+
+.section-description {
+    max-width: 720px;
+
+    margin: 12px auto 0;
+
+    color: var(--color-text-muted);
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* 기존 번호형 소제목 제거
+   HTML 재작성 이후 해당 클래스도 제거 예정 */
+
+.section-eyebrow,
+.section-kicker,
+.section-number {
+    display: none;
+}
+
+
+/* ========================================
+   09. BUTTON
+   공통 버튼
+======================================== */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 40px;
+
+    gap: 8px;
+    padding: 9px 18px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    text-align: center;
+
+    transition:
+        background-color var(--transition),
+        border-color var(--transition),
+        color var(--transition);
+}
+
+
+/* 기본 버튼 */
+
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: #40464D;
+    border-color: #40464D;
+}
+
+
+/* 테두리 버튼 */
+
+.btn-outline,
+.btn-secondary {
+    background-color: var(--color-white);
+    border-color: #CCCCCC;
+
+    color: var(--color-primary);
+}
+
+.btn-outline:hover,
+.btn-secondary:hover {
+    background-color: #F3F4F6;
+    border-color: #A0A0A0;
+}
+
+
+/* 밝은 버튼 */
+
+.btn-light {
+    background-color: var(--color-white);
+    border-color: var(--color-white);
+
+    color: var(--color-primary);
+}
+
+.btn-light:hover {
+    background-color: #E5E7EB;
+}
+
+
+/* 어두운 배경 위 테두리 버튼 */
+
+.btn-outline-light {
+    background-color: transparent;
+    border-color: #A0A0A0;
+
+    color: var(--color-white);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+
+/* 비활성화 버튼 */
+
+.btn:disabled,
+.btn.is-disabled,
+.btn[aria-disabled="true"] {
+    background-color: #F3F4F6;
+    border-color: #E0E0E0;
+
+    color: #9CA3AF;
+
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+
+/* ========================================
+   10. CARD
+   공통 카드
+======================================== */
+
+.card {
+    background-color: var(--color-white);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+
+/* 클릭 가능한 카드에만 Hover 적용 */
+
+a.card {
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition),
+        transform var(--transition);
+}
+
+a.card:hover {
+    border-color: #C5C5C5;
+
+    box-shadow: var(--shadow-sm);
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   11. TAG
+   기술 스택 및 분류 표시
+======================================== */
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 4px 10px;
+
+    background-color: #F5F5F5;
+
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-sm);
+
+    color: #4B5563;
+
+    font-size: 0.8rem;
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+.tag-accent {
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent-light);
+
+    color: var(--color-accent);
+}
+
+
+/* 프로젝트 구분 및 역할 */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 3px 9px;
+
+    background-color: #F3F4F6;
+    border-radius: var(--radius-sm);
+
+    color: var(--color-text-muted);
+
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-primary,
+.badge-accent {
+    background-color: var(--color-accent-soft);
+
+    color: var(--color-accent);
+}
+
+
+/* ========================================
+   12. TEXT LINK
+   본문 및 외부 링크
+======================================== */
+
+.text-link {
+    color: var(--color-accent);
+
+    font-weight: 500;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* ========================================
+   13. FOOTER
+   하단 공통 영역
+======================================== */
+
+.site-footer,
+#footer {
+    width: 100%;
+
+    padding: 32px 20px;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    text-align: center;
+
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+
+/* ========================================
+   14. BACK TO TOP
+   상단 이동 버튼
+======================================== */
+
+.back-to-top,
+#topBtn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    background-color: var(--color-primary);
+
+    border: 1px solid #CBD5E1;
+    border-radius: var(--radius-md);
+
+    color: var(--color-white);
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition),
+        transform var(--transition);
+}
+
+.back-to-top::after,
+#topBtn::after {
+    content: "";
+
+    width: 10px;
+    height: 10px;
+
+    border-top: 3px solid var(--color-white);
+    border-left: 3px solid var(--color-white);
+
+    transform: translateY(3px) rotate(45deg);
+}
+
+.back-to-top:hover,
+#topBtn:hover {
+    background-color: #40464D;
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   15. ACCESSIBILITY
+   키보드 접근성
+======================================== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+
+    white-space: nowrap;
+
+    border: 0;
+}
+
+
+/* ========================================
+   16. RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --container-padding: 24px;
+        --section-padding: 48px;
+    }
+
+    .nav-list,
+    .navList {
+        gap: 18px;
+    }
+
+    .header-logo,
+    .headerTitle {
+        font-size: 1.15rem;
+    }
+
+}
+
+
+/* ========================================
+   17. RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --container-padding: 20px;
+        --header-height: 60px;
+        --section-padding: 40px;
+    }
+
+    .header-inner,
+    .headerTop {
+        gap: 16px;
+    }
+
+    .header-logo,
+    .headerTitle {
+        font-size: 1.1rem;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .site-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+
+        padding: 12px 20px 20px;
+
+        background-color: var(--color-primary);
+
+        border-top: 1px solid #40464D;
+
+        display: block;
+
+        opacity: 0;
+        visibility: hidden;
+
+        transform: translateY(-16px);
+
+        pointer-events: none;
+
+        /* 화면 전환 시 애니메이션 실행 방지 */
+        transition: none;
+
+    }
+
+    /* 사용자가 메뉴를 조작했을 때만 애니메이션 적용 */
+
+    .site-nav.is-animated {
+        transition:
+            opacity 0.4s ease,
+            transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0s linear 0.4s;
+    }
+
+    .site-nav.is-open {
+        opacity: 1;
+        visibility: visible;
+
+        transform: translateY(0);
+
+        pointer-events: auto;
+
+    }
+
+    /* 메뉴가 열릴 때는 즉시 visibility 적용 */
+
+    .site-nav.is-animated.is-open {
+        transition:
+            opacity 0.4s ease,
+            transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0s;
+    }
+
+    .nav-list,
+    .navList {
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 4px;
+    }
+
+    .nav-list a,
+    .navList a {
+        display: block;
+
+        padding: 10px 0;
+    }
+
+    .nav-list a::after,
+    .navList a::after {
+        display: none;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .section-title,
+    .contentTag {
+        font-size: 1.75rem;
+    }
+
+    .back-to-top,
+    #topBtn {
+        right: 16px;
+        bottom: 16px;
+
+        width: 40px;
+        height: 40px;
+    }
+
+}
+
+
+/* ========================================
+   18. RESPONSIVE - SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+
+    :root {
+        --container-padding: 16px;
+        --section-padding: 36px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    .section-title,
+    .contentTag {
+        font-size: 1.6rem;
+    }
+
+    .section-heading {
+        margin-bottom: 24px;
+    }
+
+    .btn {
+        padding: 8px 14px;
+
+        font-size: 0.85rem;
+    }
+
+}
+
+/* ========================================
+   19. REDUCED MOTION
+   애니메이션 최소화 설정 대응
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
