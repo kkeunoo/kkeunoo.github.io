@@ -1362,3 +1362,119 @@
     }
 
 }
+/* 최종 화면 검수: 모바일 상단 버튼 간격 및 줄바꿈 */
+@media (max-width: 480px) {
+    .intro-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.46fr) minmax(0, .76fr);
+        width: 100%;
+        max-width: 420px;
+        gap: 6px;
+    }
+
+    .intro-actions .btn {
+        min-width: 0;
+        min-height: 44px;
+        padding: 9px 6px;
+        font-size: 0.84rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 350px) {
+    .intro-actions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro-actions .btn:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 320px) {
+    .intro-actions .btn {
+        white-space: normal;
+    }
+}
+
+/* ========================================
+   15. PROJECT CARD DESKTOP LAYOUT
+   PC 프로젝트 카드 영역 재배치
+======================================== */
+
+@media (min-width: 1025px) {
+
+    /* 프로젝트 카드 레이아웃 */
+    #projects .project-card {
+        grid-template-areas:
+            "preview summary"
+            "footer  summary";
+
+        grid-template-columns:
+            minmax(0, 36%)
+            minmax(0, 1fr);
+
+        grid-template-rows: auto 1fr;
+
+        column-gap: 28px;
+        row-gap: 16px;
+
+        align-items: start;
+    }
+
+    /* 대표 이미지 영역 */
+    #projects .project-preview {
+        grid-area: preview;
+    }
+
+    #projects .project-preview img {
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+    }
+
+    /* 내부 콘텐츠를 카드 Grid에 연결 */
+    #projects .project-content {
+        display: contents;
+    }
+
+    /* 오른쪽: 프로젝트 소개 및 담당 업무 */
+    #projects .project-summary {
+        grid-area: summary;
+        min-width: 0;
+    }
+
+    /* 왼쪽 하단: 기술 스택 및 링크 */
+    #projects .project-card-footer {
+        grid-area: footer;
+        min-width: 0;
+    }
+
+    /* 기술 스택 */
+    #projects .project-tags {
+        margin-top: 0;
+    }
+
+    /* 프로젝트 버튼 */
+    #projects .project-actions {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+        margin-top: 14px;
+    }
+
+    /* 버튼 공통 */
+    #projects .project-actions .btn {
+        width: 100%;
+        min-width: 0;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    /* 상세 보기 버튼 강조 */
+    #projects .project-actions .btn-primary {
+        grid-column: 1 / -1;
+    }
+}

@@ -6,6 +6,7 @@
 
 - [Portfolio Website](https://kkeunoo.github.io/)
 - [GitHub Profile](https://github.com/kkeunoo)
+- [전체 포트폴리오 PDF (42p)](./assets/documents/portfolio_all.pdf)
 
 ## 프로젝트 개요
 
@@ -43,7 +44,7 @@
 
 - 개발자 소개 및 핵심 역량
 - 기술 스택 분류
-- 대표 프로젝트 소개
+- 대표 프로젝트 소개 및 전체 포트폴리오 PDF 열람
 - 기존 직무 경력 및 교육 이력
 - GitHub 및 학습 기록 연결
 - 연락처 안내
@@ -56,6 +57,7 @@
 - 개인 기여 및 담당 업무
 - 문제 해결 과정
 - 프로젝트 회고 및 개선 방향
+- 개별 프로젝트 PDF 및 원본 이미지 열람
 - 프로젝트 간 이동 및 메인 페이지 복귀
 
 ### 공통 사용자 인터페이스
@@ -113,9 +115,13 @@ kkeunoo.github.io/
     │       ├── java/
     │       └── chimpiler/
     └── documents/
+        ├── portfolio_all.pdf
+        ├── chimpiler.pdf
+        ├── java.pdf
+        └── flower.pdf
 ```
 
-※ 이미지 및 프로젝트 PDF를 위한 일부 디렉터리는 산출물 추가 전까지 비어 있을 수 있습니다.
+프로젝트 이미지와 PDF에는 공개용으로 선별한 자료만 포함했습니다.
 
 ## UI 및 UX 구현
 
@@ -194,14 +200,23 @@ GitHub Pages를 배포 플랫폼으로 사용합니다.
 - GitHub 저장소를 통한 소스코드 및 변경 이력 관리
 - 상대경로 기반 페이지 및 리소스 연결
 
-최신 포트폴리오 소스와 프로젝트 산출물은 최종 정리 이후 배포 환경에 반영할 예정입니다.
+전체 42페이지 PDF와 프로젝트별 PDF·이미지를 정적 리소스로 제공합니다.
 
 ## 향후 개선 방향
 
-- 프로젝트별 실제 서비스 화면 및 설계 이미지 추가
-- 프로젝트 PDF 산출물 연결
 - 반응형 화면 및 접근성 지속 개선
 - 개발 경험과 학습 기록의 지속적인 갱신
+
+## 포트폴리오 PDF
+
+- [전체 포트폴리오 (42p)](./assets/documents/portfolio_all.pdf)
+- [CHIMPILER (12p)](./assets/documents/chimpiler.pdf)
+- [JAVA (14p)](./assets/documents/java.pdf)
+- [FLOWER (16p)](./assets/documents/flower.pdf)
+
+## 이미지 출처
+
+FLOWER 대표 화면의 설악산 배경: [kallerna / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_7.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 화면 구성에 맞게 크롭했습니다.
 
 ## Portfolio & Archive
 

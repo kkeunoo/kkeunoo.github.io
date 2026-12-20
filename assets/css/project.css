@@ -1082,3 +1082,79 @@
     }
 
 }
+/* 공개용 프로젝트 자료: 기존 레이아웃과 여백을 유지합니다. */
+.project-visuals {
+    display: grid;
+    min-width: 0;
+    gap: 18px;
+    align-content: start;
+}
+.project-image-link {
+    display: block;
+    border-radius: var(--radius-md);
+    cursor: zoom-in;
+}
+.project-image-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+.project-figure .project-image {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin-inline: auto;
+    object-fit: contain;
+}
+.image-credit {
+    margin-top: 8px;
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
+.image-credit a {
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/* 최종 화면 검수: 여러 자료가 있는 담당 업무의 PC 레이아웃 */
+@media (min-width: 769px) {
+    /* 두 이미지가 큰 경우: 설명 다음에 자료를 2열로 배치 */
+    .contribution-grid.gallery-pair {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .gallery-pair > .project-visuals {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 20px;
+    }
+
+    /* 세 이미지: 첫 자료는 설명 옆, 나머지는 다음 행 전체 너비 */
+    .gallery-trio > .project-visuals {
+        display: contents;
+    }
+
+    .gallery-trio > .project-visuals > .project-figure:nth-child(1) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .gallery-trio > .project-visuals > .project-figure:nth-child(2) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .gallery-trio > .project-visuals > .project-figure:nth-child(3) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+}
+
+/* 도면 확대 방법을 캡션에서 직접 안내 */
+.figure-enlarge-hint {
+    display: inline-block;
+    color: var(--color-accent);
+    white-space: nowrap;
+    font-size: 0.8rem;
+}
