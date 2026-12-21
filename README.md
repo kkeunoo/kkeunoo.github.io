@@ -2,7 +2,7 @@
 
 **배움을 구현으로, 구현을 개선으로 이어가는 신입 백엔드 개발자입니다.**
 
-개발 역량과 프로젝트 경험, 개인 기여 및 문제 해결 과정을 정리하기 위해 제작한 개인 개발자 포트폴리오입니다.
+개발 역량과 프로젝트 경험, 개인 기여, 핵심 구현과 검증 결과를 정리하기 위해 제작한 개인 개발자 포트폴리오입니다.
 
 - [Portfolio Website](https://kkeunoo.github.io/)
 - [GitHub Profile](https://github.com/kkeunoo)
@@ -22,7 +22,7 @@
 
 교육 과정에서 수행한 팀 프로젝트와 기존 직무 경험, 학습 과정 및 개발 역량을 하나의 웹사이트에서 확인할 수 있도록 구성했습니다.
 
-프로젝트별 상세 페이지에서는 개인 기여, 시스템 구조, 문제 해결 과정 및 개발 회고를 확인할 수 있습니다.
+프로젝트별 상세 페이지에서는 개인 기여, 설계 산출물, 구현 화면, 검증 결과와 개발 회고를 확인할 수 있습니다.
 
 ## 기술 스택
 
@@ -53,10 +53,10 @@
 
 - 프로젝트 개요 및 주요 기능
 - 기술 스택
-- 서비스 아키텍처 및 데이터베이스 설계
+- ERD·UML·스토리보드·WBS 등 설계 산출물
 - 개인 기여 및 담당 업무
-- 문제 해결 과정
-- 프로젝트 회고 및 개선 방향
+- 실제 구현 화면과 핵심 기능 검증 결과
+- 프로젝트 회고
 - 개별 프로젝트 PDF 및 원본 이미지 열람
 - 프로젝트 간 이동 및 메인 페이지 복귀
 
@@ -74,7 +74,7 @@
 | --- | --- |
 | [Main](./index.html) | 개발자 소개 및 전체 포트폴리오 |
 | [FLOWER](./projects/flower.html) | AI 기반 종합 여행 플랫폼 |
-| [JAVA](./projects/java.html) | AI 기반 건강관리 웹서비스 |
+| [AI 건강관리 웹서비스](./projects/java.html) | 팀명 JAVA · RAG 기반 건강 분석·기록 관리 |
 | [CHIMPILER](./projects/chimpiler.html) | 헬스케어 커머스 웹서비스 |
 
 메인 페이지에서는 개발자의 전체 경험을 요약하고, 프로젝트 상세 페이지에서는 프로젝트별 기술 경험과 개인 담당 업무를 구체적으로 설명합니다.
@@ -84,10 +84,20 @@
 | Project | Description | Role | Repository |
 | --- | --- | --- | --- |
 | FLOWER | AI 기반 종합 여행 플랫폼 | 팀장 · 백엔드 개발 | [GitHub](https://github.com/kkeunoo/flower-travel) |
-| JAVA | AI 기반 건강관리 웹서비스 | 팀원 · 백엔드 개발 | [GitHub](https://github.com/kkeunoo/java-healthcare) |
+| AI 기반 건강관리 웹서비스 (팀명 JAVA) | RAG 건강 분석·활동 계획 및 기록 관리 | 팀원 · 백엔드 개발 | [GitHub](https://github.com/kkeunoo/java-healthcare) |
 | CHIMPILER | 헬스케어 커머스 웹서비스 | 팀원 · 웹서비스 개발 | [GitHub](https://github.com/kkeunoo/chimpiler-healthcare) |
 
 각 프로젝트의 GitHub 저장소에는 소스코드와 함께 프로젝트 소개, 개인 기여, 기술 구현 문서, 데이터베이스 및 설계 산출물을 정리했습니다.
+
+### 개발 환경 검증 규모 (2026.12.21)
+
+| 프로젝트 | 데이터 | DB 테이블 | API 엔드포인트 |
+| --- | --- | ---: | ---: |
+| FLOWER | 여행지 48,728건 | 18 | 184 |
+| AI 건강관리 웹서비스 (JAVA) | 검색 문서 350건 | 32 | 107 |
+| CHIMPILER | 활성 상품 60개 | 25 | 78 |
+
+팀 프로젝트 전체 규모이며 API 엔드포인트는 서버 요청 경로와 HTTP 요청 방식 조합 기준입니다. 운영 트래픽이나 판매 실적을 의미하지 않습니다.
 
 ## 디렉터리 구조
 
@@ -200,19 +210,14 @@ GitHub Pages를 배포 플랫폼으로 사용합니다.
 - GitHub 저장소를 통한 소스코드 및 변경 이력 관리
 - 상대경로 기반 페이지 및 리소스 연결
 
-전체 20페이지 PDF와 프로젝트별 PDF·이미지를 정적 리소스로 제공합니다.
-
-## 향후 개선 방향
-
-- 반응형 화면 및 접근성 지속 개선
-- 개발 경험과 학습 기록의 지속적인 갱신
+전체 20페이지 통합 PDF와 개별 상세 PDF(FLOWER 12p, JAVA 10p, CHIMPILER 10p)를 정적 리소스로 제공합니다. 통합 PDF는 채용용 요약본이며 개별 상세 PDF에는 설계 산출물·구현 코드·개발 환경 검증 결과를 추가했습니다.
 
 ## 포트폴리오 PDF
 
 - [전체 포트폴리오 (20p)](./assets/documents/portfolio_all.pdf)
-- [CHIMPILER (12p)](./assets/documents/chimpiler.pdf)
-- [JAVA (14p)](./assets/documents/java.pdf)
-- [FLOWER (16p)](./assets/documents/flower.pdf)
+- [FLOWER (12p)](./assets/documents/flower.pdf)
+- [AI 건강관리 웹서비스 · JAVA (10p)](./assets/documents/java.pdf)
+- [CHIMPILER (10p)](./assets/documents/chimpiler.pdf)
 
 ## 이미지 출처
 

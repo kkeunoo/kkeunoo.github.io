@@ -1,1160 +1,131 @@
-/* ========================================
-   PROJECT DETAIL PAGE
-   프로젝트 상세 페이지 공통 스타일
-======================================== */
-
-
-/* ========================================
-   01. PROJECT INTRO
-   프로젝트 상단 소개
-======================================== */
-
-.project-intro {
-    padding: 64px 0 60px;
-
-    background-color: var(--color-primary);
-    color: var(--color-white);
-
-    text-align: center;
-}
-
-.project-intro .project-name {
-    font-family: var(--font-title);
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-    font-weight: 700;
-    letter-spacing: -0.04em;
-
-    overflow-wrap: anywhere;
-}
-
-.project-intro .project-subtitle {
-    margin-top: 12px;
-
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    font-weight: 500;
-}
-
-.project-intro .project-meta {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-
-    gap: 8px 20px;
-    margin-top: 24px;
-
-    color: #CBD5E1;
-    font-size: 0.95rem;
-}
-
-.project-intro .project-role {
-    margin-top: 8px;
-
-    color: #CBD5E1;
-    font-size: 0.95rem;
-}
-
-
-/* 프로젝트 외부 링크 */
-
-.project-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-
-    gap: 12px;
-    margin-top: 28px;
-}
-
-.project-link {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-
-    gap: 8px;
-    min-width: 120px;
-    padding: 9px 18px;
-
-    border: 1px solid #CBD5E1;
-    border-radius: var(--radius-md);
-
-    color: var(--color-white);
-
-    font-family: var(--font-heading);
-    font-size: 0.9rem;
-    font-weight: 600;
-
-    transition:
-        background-color var(--transition),
-        color var(--transition);
-}
-
-.project-link:hover {
-    background-color: var(--color-white);
-    color: var(--color-primary);
-}
-
-.project-link.is-disabled {
-    opacity: 0.5;
-    cursor: default;
-}
-
-
-/* ========================================
-   02. PROJECT SECTION
-   상세 페이지 콘텐츠 영역
-======================================== */
-
-.project-content {
-    width: 100%;
-}
-
-.project-section {
-    padding: var(--section-padding) 0;
-}
-
-.project-section + .project-section {
-    border-top: 1px solid var(--color-border);
-}
-
-.project-section .section-heading {
-    margin-bottom: 40px;
-}
-
-.project-section .section-title {
-    font-family: var(--font-title);
-    letter-spacing: -0.03em;
-}
-
-.project-section-description {
-    max-width: 760px;
-
-    margin: 12px auto 0;
-
-    color: var(--color-text-muted);
-    text-align: center;
-    font-size: 0.95rem;
-}
-
-
-/* ========================================
-   03. OVERVIEW
-   프로젝트 개요
-======================================== */
-
-.overview-grid {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    align-items: center;
-
-    gap: 40px;
-}
-
-.overview-grid > * {
-    min-width: 0;
-}
-
-.overview-content {
-    display: flex;
-    flex-direction: column;
-
-    gap: 24px;
-}
-
-.overview-item h3 {
-    margin-bottom: 8px;
-
-    font-family: var(--font-heading);
-    font-size: 1.15rem;
-}
-
-.overview-item p {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-
-/* 일반적인 설명 목록 */
-
-.project-list {
-    display: flex;
-    flex-direction: column;
-
-    gap: 8px;
-}
-
-.project-list li {
-    position: relative;
-
-    padding-left: 16px;
-
-    color: var(--color-text-muted);
-    line-height: 1.7;
-}
-
-.project-list li::before {
-    content: "";
-
-    position: absolute;
-    top: 0.8em;
-    left: 2px;
-
-    width: 4px;
-    height: 4px;
-
-    background-color: var(--color-primary);
-    border-radius: 50%;
-}
-
-
-/* ========================================
-   04. PROJECT IMAGE
-   실행 화면 및 이미지
-======================================== */
-
-.project-figure {
-    min-width: 0;
-    margin: 0;
-}
-
-.project-image {
-    display: block;
-
-    width: 100%;
-    height: auto;
-
-    background-color: var(--color-white);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-}
-
-.project-figure figcaption {
-    margin-top: 10px;
-
-    color: var(--color-text-muted);
-    font-size: 0.85rem;
-    text-align: center;
-}
-
-
-/* 대표 이미지 */
-
-.overview-image .project-image {
-    aspect-ratio: 16 / 10;
-    object-fit: contain;
-}
-
-
-/* 이미지 준비 전 임시 영역 */
-
-.image-placeholder {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 100%;
-    aspect-ratio: 16 / 10;
-
-    padding: 20px;
-
-    background-color: var(--color-background-sub);
-    border: 1px dashed var(--color-border);
-    border-radius: var(--radius-md);
-
-    color: var(--color-text-muted);
-    font-size: 0.9rem;
-    text-align: center;
-}
-
-
-/* 여러 이미지 배치 */
-
-.project-gallery {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    gap: 24px;
-    margin-top: 24px;
-}
-
-.project-gallery.is-single {
-    grid-template-columns: minmax(0, 1fr);
-}
-
-.project-gallery.is-three {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-
-/* ========================================
-   05. TECH STACK
-   프로젝트 기술 스택
-======================================== */
-
-.project-tech-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 30px 40px;
-}
-
-.project-tech-item {
-    min-width: 0;
-
-    padding-bottom: 24px;
-
-    border-bottom: 1px solid var(--color-border);
-}
-
-.project-tech-item h3 {
-    margin-bottom: 14px;
-
-    font-family: var(--font-heading);
-    font-size: 1.15rem;
-}
-
-.project-tech-item p {
-    margin-top: 12px;
-
-    color: var(--color-text-muted);
-    font-size: 0.9rem;
-    line-height: 1.8;
-}
-
-
-/* 기술 태그 */
-
-.project-tech-tags {
-    display: flex;
-    flex-wrap: wrap;
-
-    gap: 6px;
-}
-
-.project-tech-tag {
-    display: inline-flex;
-    align-items: center;
-
-    padding: 5px 10px;
-
-    background-color: #F3F4F6;
-    border: 1px solid #E2E5E9;
-    border-radius: 4px;
-
-    color: #475569;
-    font-size: 0.85rem;
-
-    transition:
-        background-color var(--transition),
-        transform var(--transition);
-}
-
-.project-tech-tag:hover {
-    transform: translateY(-2px);
-}
-
-
-/* Backend */
-
-.tech-backend .project-tech-tag {
-    background-color: #EEF2F7;
-    border-color: #DCE4EF;
-    color: #365474;
-}
-
-.tech-backend .project-tech-tag:hover {
-    background-color: #E0E8F2;
-}
-
-
-/* Database */
-
-.tech-database .project-tech-tag {
-    background-color: #EEF4F0;
-    border-color: #DCE8E0;
-    color: #416A55;
-}
-
-.tech-database .project-tech-tag:hover {
-    background-color: #DFEBE3;
-}
-
-
-/* Search */
-
-.tech-search .project-tech-tag {
-    background-color: #F8F5E9;
-    border-color: #E9E2CC;
-    color: #806A36;
-}
-
-.tech-search .project-tech-tag:hover {
-    background-color: #F0E9D4;
-}
-
-
-/* AI */
-
-.tech-ai .project-tech-tag {
-    background-color: #F1EDF6;
-    border-color: #E5DEEF;
-    color: #6C5685;
-}
-
-.tech-ai .project-tech-tag:hover {
-    background-color: #E7DFF0;
-}
-
-
-/* Frontend */
-
-.tech-frontend .project-tech-tag {
-    background-color: #EDF4F6;
-    border-color: #DCE9ED;
-    color: #3D6878;
-}
-
-.tech-frontend .project-tech-tag:hover {
-    background-color: #DFEBEF;
-}
-
-
-/* External API */
-
-.tech-api .project-tech-tag {
-    background-color: #F7F1EB;
-    border-color: #EDE2D7;
-    color: #886746;
-}
-
-.tech-api .project-tech-tag:hover {
-    background-color: #F0E5D9;
-}
-
-
-/* Collaboration */
-
-.tech-collaboration .project-tech-tag {
-    background-color: #F3F4F6;
-    border-color: #E2E5E9;
-    color: #475569;
-}
-
-.tech-collaboration .project-tech-tag:hover {
-    background-color: #E5E7EB;
-}
-
-
-/* 기술 스택 하단 설명 */
-
-.project-tech-note {
-    margin-top: 24px;
-
-    color: var(--color-text-muted);
-    font-size: 0.85rem;
-    line-height: 1.7;
-}
-
-
-/* ========================================
-   06. ARCHITECTURE
-   시스템 구성도 및 ERD
-======================================== */
-
-.architecture-list {
-    display: flex;
-    flex-direction: column;
-
-    gap: 40px;
-}
-
-.architecture-item h3 {
-    margin-bottom: 12px;
-
-    font-family: var(--font-heading);
-    font-size: 1.3rem;
-}
-
-.architecture-item > p {
-    margin-bottom: 20px;
-
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-.architecture-item .project-figure {
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-
-/* 주요 데이터 및 테이블 설명 */
-
-.architecture-detail {
-    margin-top: 24px;
-}
-
-.architecture-detail h4 {
-    margin-bottom: 12px;
-
-    font-size: 1.05rem;
-}
-
-
-/* ========================================
-   07. CONTRIBUTION
-   주요 담당 업무
-======================================== */
-
-.contribution-list {
-    display: flex;
-    flex-direction: column;
-
-    gap: 40px;
-}
-
-.contribution-item {
-    min-width: 0;
-}
-
-.contribution-item + .contribution-item {
-    padding-top: 40px;
-
-    border-top: 1px solid var(--color-border);
-}
-
-
-/* 담당 업무 제목 */
-
-.contribution-heading {
-    display: flex;
-    align-items: baseline;
-
-    gap: 14px;
-    margin-bottom: 24px;
-}
-
-.contribution-number {
-    flex-shrink: 0;
-
-    color: var(--color-text-muted);
-
-    font-family: var(--font-title);
-    font-size: 1.35rem;
-    font-weight: 600;
-}
-
-.contribution-heading h3 {
-    font-family: var(--font-heading);
-    font-size: 1.35rem;
-}
-
-
-/* 이미지 및 설명 배치 */
-
-.contribution-grid {
+/* Project detail pages — shared, responsive evidence layout */
+.detail-page {
+    --project-accent: #087d73;
+    --project-tint: #eaf5f2;
+    --project-ink: #183044;
+    --project-line: #dce4e8;
+}
+.theme-java { --project-accent: #376a50; --project-tint: #edf4ee; }
+.theme-chimpiler { --project-accent: #63538c; --project-tint: #f1eff7; }
+.detail-page main { color: var(--project-ink); }
+.project-intro { padding: 44px 0; background: #183044; color: #fff; }
+.project-hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: start;
-
-    gap: 32px;
-}
-
-.contribution-grid > * {
-    min-width: 0;
-}
-
-.contribution-grid.is-single {
-    grid-template-columns: minmax(0, 1fr);
-}
-
-
-/* 담당 업무 설명 */
-
-.contribution-description {
-    display: flex;
-    flex-direction: column;
-
-    gap: 18px;
-}
-
-.contribution-description > p {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-.contribution-detail {
-    display: flex;
-    flex-direction: column;
-
-    gap: 6px;
-}
-
-.contribution-detail dt {
-    font-family: var(--font-heading);
-    font-size: 1rem;
-    font-weight: 700;
-}
-
-.contribution-detail dd {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-
-/* ========================================
-   08. TABLE
-   기술 설명 및 데이터 표
-======================================== */
-
-.project-table-wrap {
-    width: 100%;
-    overflow-x: auto;
-
-    margin-top: 20px;
-}
-
-.project-table {
-    width: 100%;
-    min-width: 480px;
-
-    border-collapse: collapse;
-
-    font-size: 0.9rem;
-    text-align: left;
-}
-
-.project-table th,
-.project-table td {
-    padding: 13px 16px;
-
-    border-bottom: 1px solid var(--color-border);
-
-    vertical-align: top;
-}
-
-.project-table th {
-    background-color: var(--color-background-sub);
-
-    font-family: var(--font-heading);
-    font-weight: 700;
-}
-
-.project-table td {
-    color: var(--color-text-muted);
-    line-height: 1.7;
-}
-
-.project-table tbody tr:hover {
-    background-color: var(--color-background-sub);
-}
-
-
-/* ========================================
-   09. TROUBLESHOOTING
-   문제 해결 과정
-======================================== */
-
-.troubleshooting-list {
-    display: flex;
-    flex-direction: column;
-
     gap: 40px;
-}
-
-.troubleshooting-item {
-    padding-left: 24px;
-
-    border-left: 3px solid var(--color-border);
-}
-
-.troubleshooting-item h3 {
-    margin-bottom: 24px;
-
-    font-family: var(--font-heading);
-    font-size: 1.35rem;
-}
-
-.troubleshooting-steps {
-    display: flex;
-    flex-direction: column;
-
-    gap: 20px;
-}
-
-.troubleshooting-step h4 {
-    margin-bottom: 6px;
-
-    font-family: var(--font-heading);
-    font-size: 1rem;
-}
-
-.troubleshooting-step p {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-.troubleshooting-step .project-list {
-    margin-top: 8px;
-}
-
-
-/* 해결 결과 강조 */
-
-.troubleshooting-result {
-    margin-top: 24px;
-    padding: 18px 20px;
-
-    background-color: var(--color-background-sub);
-    border-radius: var(--radius-md);
-}
-
-.troubleshooting-result h4 {
-    margin-bottom: 8px;
-
-    font-family: var(--font-heading);
-    font-size: 1rem;
-}
-
-.troubleshooting-result p {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-
-/* ========================================
-   10. CODE BLOCK
-   핵심 코드 설명
-======================================== */
-
-.project-code {
-    min-width: 0;
-
-    margin-top: 24px;
-
-    background-color: var(--color-primary);
-    border-radius: var(--radius-md);
-
-    overflow: hidden;
-}
-
-.project-code-title {
-    padding: 10px 18px;
-
-    background-color: #343A40;
-    color: #CBD5E1;
-
-    font-family: var(--font-code);
-    font-size: 0.8rem;
-
-    overflow-wrap: anywhere;
-}
-
-.project-code pre {
-    margin: 0;
-    padding: 20px;
-
-    color: #E2E8F0;
-
-    font-family: var(--font-code);
-    font-size: 0.85rem;
-    line-height: 1.8;
-
-    white-space: pre;
-    overflow-x: auto;
-}
-
-.project-code pre code {
-    font: inherit;
-}
-
-
-/* 본문 안에 사용되는 짧은 코드 */
-
-.project-content p code,
-.project-content li code,
-.project-content dd code,
-.project-content td code {
-    padding: 2px 5px;
-
-    background-color: var(--color-background-sub);
-    border-radius: 3px;
-
-    font-family: var(--font-code);
-    font-size: 0.9em;
-
-    overflow-wrap: anywhere;
-}
-
-
-/* ========================================
-   11. REVIEW
-   프로젝트 회고
-======================================== */
-
-.review-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-
-    gap: 32px;
-}
-
-.review-item {
-    min-width: 0;
-
-    padding-top: 20px;
-
-    border-top: 2px solid var(--color-border);
-}
-
-.review-item h3 {
-    margin-bottom: 16px;
-
-    font-family: var(--font-heading);
-    font-size: 1.2rem;
-}
-
-.review-item p {
-    color: var(--color-text-muted);
-    line-height: 1.8;
-}
-
-.review-item p + p {
-    margin-top: 12px;
-}
-
-
-/* 회고 하단 요약 */
-
-.review-summary {
-    max-width: 850px;
-
-    margin: 36px auto 0;
-    padding-top: 24px;
-
-    border-top: 1px solid var(--color-border);
-
-    color: var(--color-text-muted);
-    text-align: center;
-    line-height: 1.9;
-}
-
-
-/* ========================================
-   12. PROJECT NAVIGATION
-   프로젝트 이동
-======================================== */
-
-.project-navigation {
-    padding: 32px 0;
-
-    border-top: 1px solid var(--color-border);
-}
-
-.project-navigation-inner {
-    display: flex;
-    justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-
-    gap: 20px;
 }
-
-.project-nav-link {
-    display: inline-flex;
-    align-items: center;
-
-    gap: 8px;
-
-    font-family: var(--font-heading);
-    font-size: 0.95rem;
-    font-weight: 600;
-
-    transition: color var(--transition);
+.project-hero-grid > * { min-width: 0; }
+.project-kicker { font-weight: 700; color: #bce6db; font-size: .88rem; margin-bottom: 9px; }
+.hero-copy h1 { font-family: var(--font-title); font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.045em; line-height: 1.24; overflow-wrap: anywhere; }
+.project-subtitle { margin-top: 8px; font-size: 1.15rem; font-weight: 600; }
+.project-meta { margin-top: 16px; color: #d5e1e8; font-size: .92rem; }
+.hero-copy .project-description { margin-top: 13px; color: #e2edf2; line-height: 1.75; }
+.project-links { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
+.project-link { border: 1px solid #b5c6d1; color: #fff; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; min-height: 44px; padding: 7px 16px; font-size: .9rem; font-weight: 700; }
+.project-link:hover { background: #fff; color: #183044; }
+.primary-link { background: #fff; color: #183044; border-color: #fff; }
+.primary-link:hover { background: #d5e5e9; }
+.evidence-figure { min-width: 0; margin: 0; }
+.evidence-figure a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--project-line); background: #f8fafb; }
+.evidence-figure img { display: block; width: 100%; height: auto; object-fit: contain; max-width: 100%; }
+.evidence-figure a:hover { outline: 2px solid var(--project-accent); outline-offset: 2px; }
+.evidence-figure figcaption { margin-top: 8px; color: #526575; font-size: .86rem; line-height: 1.5; overflow-wrap: anywhere; }
+.zoom-text { font-size: .76rem; color: var(--project-accent); white-space: nowrap; }
+.cover-figure img { background: #fff; aspect-ratio: 16 / 9; }
+.cover-figure figcaption, .cover-figure .zoom-text, .image-credit { color: #d5e1e8; }
+.image-credit { font-size: .74rem; line-height: 1.55; margin-top: 8px; }
+.image-credit a { text-decoration: underline; }
+.overview-body { padding-top: 28px; padding-bottom: 30px; }
+.metric-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px),1fr)); gap: 10px; margin: 0 0 7px; }
+.metric-strip > div { display: flex; flex-direction: column-reverse; padding: 12px 15px; background: var(--project-tint); border-radius: 8px; min-width: 0; }
+.metric-strip dt { font-size: .82rem; color: #425866; line-height: 1.4; }
+.metric-strip dd { font-size: clamp(1.35rem,2.5vw,1.95rem); color: var(--project-accent); line-height: 1.3; font-weight: 800; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.measure-note { color: #586b79; font-size: .79rem; line-height: 1.65; margin-top: 9px; }
+.overview-role { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; margin-top: 24px; }
+.overview-role > * { min-width: 0; }
+.overview-role h2 { font-size: 1.1rem; margin-bottom: 6px; }
+.overview-role p, .evidence-panel p { color: #435766; font-size: .94rem; line-height: 1.7; }
+.overview-role .stack-heading { margin-top: 12px; }
+.evidence-list { list-style: disc; padding-left: 1.1rem; color: #435766; }
+.evidence-list li { padding-left: 2px; font-size: .94rem; }
+.evidence-list li+li { margin-top: 4px; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.project-tags .tag { display: inline-block; font-size: .78rem; padding: 4px 9px; border-radius: 5px; background: #f2f5f6; border: 1px solid var(--project-line); color: #435766; }
+.detail-local-nav { background: #f7f9fa; border-block: 1px solid var(--project-line); }
+.detail-local-nav .container { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-top: 10px; padding-bottom: 10px; }
+.detail-local-nav a { color: var(--project-ink); font-weight: 700; font-size: .91rem; }
+.detail-local-nav a:hover { color: var(--project-accent); text-decoration: underline; }
+.project-section { padding: 36px 0; border-bottom: 1px solid var(--project-line); }
+.detail-section-heading { margin-bottom: 18px; }
+.detail-section-heading h2 { font-family: var(--font-heading); font-size: clamp(1.45rem, 2.4vw, 1.9rem); line-height: 1.35; letter-spacing: -.03em; color: var(--project-ink); }
+.detail-section-heading h2::before { content: ""; display: inline-block; width: 5px; height: 1em; vertical-align: -.10em; margin-right: 10px; background: var(--project-accent); border-radius: 2px; }
+.artifact-grid, .screen-grid, .review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.artifact-grid .evidence-figure img { height: clamp(150px, 19vw, 235px); background: #f8fafb; }
+.artifact-grid { margin-bottom: 18px; }
+.evidence-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; align-items: start; }
+.evidence-grid > *, .artifact-grid > *, .screen-grid > *, .review-grid > * { min-width: 0; }
+.evidence-panel { padding: 18px; border: 1px solid var(--project-line); border-radius: 8px; min-width: 0; background: #fff; }
+.evidence-panel h3 { font-size: 1rem; font-weight: 750; color: var(--project-ink); margin-bottom: 9px; }
+.evidence-panel > * + * { margin-top: 10px; }
+.evidence-panel h3 + * { margin-top: 0; }
+.evidence-panel .metric-strip { margin-top: 10px; }
+.screen-card { border: 1px solid var(--project-line); border-radius: 10px; padding: 12px; background: #fff; }
+.screen-card .evidence-figure img { height: clamp(145px,19vw,235px); background-color: #f8fafb; }
+.screen-card .evidence-figure figcaption { font-size: .78rem; }
+.screen-caption { margin-top: 12px; }
+.screen-caption h3 { font-size: 1.06rem; line-height: 1.4; margin-bottom: 5px; }
+.screen-caption p { color: #435766; font-size: .9rem; }
+.verification-list { display: grid; gap: 18px; }
+.implementation { background: #f9fbfc; border: 1px solid var(--project-line); border-radius: 10px; padding: 20px; }
+.implementation-heading { margin-bottom: 15px; }
+.implementation-heading h3 { color: var(--project-accent); font-size: 1.24rem; line-height: 1.4; margin-bottom: 5px; }
+.implementation-heading p { font-size: .94rem; color: #435766; line-height: 1.65; }
+.implementation > * + * { margin-top: 13px; }
+.implementation .evidence-panel { height: 100%; }
+.table-wrap { overflow-x: auto; min-width: 0; max-width: 100%; border: 1px solid var(--project-line); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; background: white; font-size: .84rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+caption { text-align: left; padding: 8px 10px; font-weight: 700; background: #fff; }
+th,td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--project-line); vertical-align: middle; overflow-wrap: anywhere; }
+thead th { background: var(--project-tint); font-weight: 700; color: var(--project-ink); }
+tbody th { font-weight: 500; }
+tbody tr:last-child > * { border-bottom: 0; }
+.evidence-flow { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,115px),1fr)); gap: 8px; margin: 0 0 10px; }
+.evidence-flow li { background: var(--project-tint); color: var(--project-accent); border-radius: 6px; padding: 9px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: .83rem; font-weight: 700; min-height: 44px; }
+.code-block { border-radius: 7px; overflow: hidden; background: #183044; color: #f5f8fb; }
+.code-block p { color: #d5e1e8; background: #253d50; padding: 8px 11px; font-size: .78rem; font-weight: 600; }
+.code-block pre { margin: 0; padding: 12px; max-width: 100%; overflow-x: auto; font-size: .82rem; line-height: 1.55; }
+.code-block code { font-family: var(--font-code); }
+.compact-figure img { max-height: 185px; }
+.compact-figure figcaption { font-size: .78rem; }
+.project-navigation { padding: 22px 0 36px; }
+.project-navigation-inner { display: flex; gap: 10px; flex-wrap: wrap; }
+.project-nav-link { border: 1px solid var(--project-line); border-radius: 7px; padding: 9px 14px; font-weight: 700; font-size: .9rem; color: var(--project-ink); }
+.project-nav-link:hover { background: var(--project-tint); color: var(--project-accent); }
+@media (max-width: 900px) {
+    .project-hero-grid { gap: 24px; }
+    .artifact-grid,.screen-grid,.review-grid { gap: 12px; }
+    .project-intro { padding: 32px 0; }
 }
-
-.project-nav-link:hover {
-    color: var(--color-accent);
+@media (max-width: 680px) {
+    .project-hero-grid,.overview-role,.evidence-grid,.artifact-grid,.screen-grid,.review-grid { grid-template-columns: minmax(0,1fr); }
+    .project-hero-grid { gap: 22px; }
+    .project-intro { padding: 28px 0; }
+    .project-section { padding: 28px 0; }
+    .artifact-grid .evidence-figure img,.screen-card .evidence-figure img { height: auto; max-height: 280px; }
+    .metric-strip { grid-template-columns: repeat(auto-fit,minmax(min(100%,100px),1fr)); gap: 6px; }
+    .metric-strip > div { padding: 10px; }
+    .metric-strip dd { font-size: 1.25rem; }
+    .metric-strip dt { font-size: .74rem; }
+    .evidence-panel,.implementation { padding: 13px; }
+    .detail-local-nav .container { gap: 8px 16px; }
+    .project-links .project-link { flex: 1 1 auto; padding: 6px 10px; }
+    .table-wrap table { font-size: .8rem; }
+    th,td { padding: 7px 7px; }
+    .code-block pre { font-size: .76rem; }
+    .project-navigation-inner { flex-direction: column; }
 }
-
-.project-nav-link.is-next {
-    margin-left: auto;
-}
-
-
-/* ========================================
-   13. RESPONSIVE - TABLET
-======================================== */
-
-@media (max-width: 1024px) {
-
-    .project-intro {
-        padding: 56px 0;
-    }
-
-    .overview-grid {
-        gap: 28px;
-    }
-
-    .project-tech-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-
-        gap: 28px;
-    }
-
-    .contribution-grid {
-        gap: 24px;
-    }
-
-    .review-grid {
-        gap: 24px;
-    }
-
-    .project-gallery.is-three {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-}
-
-
-/* ========================================
-   14. RESPONSIVE - MOBILE
-======================================== */
-
-@media (max-width: 768px) {
-
-    .project-intro {
-        padding: 44px 0;
-    }
-
-    .project-intro .project-subtitle {
-        font-size: 1.05rem;
-    }
-
-    .project-intro .project-meta {
-        margin-top: 20px;
-
-        gap: 6px 14px;
-
-        font-size: 0.85rem;
-    }
-
-    .project-links {
-        margin-top: 24px;
-    }
-
-    .project-section .section-heading {
-        margin-bottom: 28px;
-    }
-
-    .overview-grid {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 28px;
-    }
-
-    .overview-content {
-        gap: 20px;
-    }
-
-    .project-tech-grid {
-        gap: 24px;
-    }
-
-    .architecture-list {
-        gap: 32px;
-    }
-
-    .contribution-list {
-        gap: 32px;
-    }
-
-    .contribution-item + .contribution-item {
-        padding-top: 32px;
-    }
-
-    .contribution-heading {
-        gap: 10px;
-        margin-bottom: 20px;
-    }
-
-    .contribution-heading h3 {
-        font-size: 1.2rem;
-    }
-
-    .contribution-number {
-        font-size: 1.15rem;
-    }
-
-    .contribution-grid {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 24px;
-    }
-
-    .project-gallery,
-    .project-gallery.is-three {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 20px;
-    }
-
-    .troubleshooting-list {
-        gap: 32px;
-    }
-
-    .troubleshooting-item {
-        padding-left: 16px;
-    }
-
-    .troubleshooting-item h3 {
-        font-size: 1.2rem;
-    }
-
-    .review-grid {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 24px;
-    }
-
-    .project-navigation {
-        padding: 24px 0;
-    }
-
-}
-
-
-/* ========================================
-   15. RESPONSIVE - SMALL MOBILE
-======================================== */
-
-@media (max-width: 480px) {
-
-    .project-intro {
-        padding: 36px 0;
-    }
-
-    .project-intro .project-name {
-        font-size: 2rem;
-    }
-
-    .project-intro .project-subtitle {
-        font-size: 1rem;
-    }
-
-    .project-link {
-        min-width: 100px;
-        padding: 8px 14px;
-
-        font-size: 0.85rem;
-    }
-
-    .project-tech-grid {
-        grid-template-columns: minmax(0, 1fr);
-
-        gap: 24px;
-    }
-
-    .project-tech-item {
-        padding-bottom: 20px;
-    }
-
-    .project-code pre {
-        padding: 16px;
-
-        font-size: 0.8rem;
-    }
-
-    .troubleshooting-result {
-        padding: 16px;
-    }
-
-    .project-navigation-inner {
-        flex-direction: column;
-        align-items: stretch;
-
-        gap: 16px;
-    }
-
-    .project-nav-link.is-next {
-        margin-left: 0;
-    }
-
-}
-/* 공개용 프로젝트 자료: 기존 레이아웃과 여백을 유지합니다. */
-.project-visuals {
-    display: grid;
-    min-width: 0;
-    gap: 18px;
-    align-content: start;
-}
-.project-image-link {
-    display: block;
-    border-radius: var(--radius-md);
-    cursor: zoom-in;
-}
-.project-image-link:focus-visible {
-    outline: 2px solid var(--color-primary);
-    outline-offset: 4px;
-}
-.project-figure .project-image {
-    max-width: 100%;
-    width: auto;
-    height: auto;
-    margin-inline: auto;
-    object-fit: contain;
-}
-.image-credit {
-    margin-top: 8px;
-    color: var(--color-text-muted);
-    font-size: 0.75rem;
-    line-height: 1.6;
-}
-.image-credit a {
-    text-decoration: underline;
-    overflow-wrap: anywhere;
-}
-
-/* 최종 화면 검수: 여러 자료가 있는 담당 업무의 PC 레이아웃 */
-@media (min-width: 769px) {
-    /* 두 이미지가 큰 경우: 설명 다음에 자료를 2열로 배치 */
-    .contribution-grid.gallery-pair {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-    }
-
-    .gallery-pair > .project-visuals {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        align-items: start;
-        gap: 20px;
-    }
-
-    /* 세 이미지: 첫 자료는 설명 옆, 나머지는 다음 행 전체 너비 */
-    .gallery-trio > .project-visuals {
-        display: contents;
-    }
-
-    .gallery-trio > .project-visuals > .project-figure:nth-child(1) {
-        grid-column: 2;
-        grid-row: 1;
-    }
-
-    .gallery-trio > .project-visuals > .project-figure:nth-child(2) {
-        grid-column: 1;
-        grid-row: 2;
-    }
-
-    .gallery-trio > .project-visuals > .project-figure:nth-child(3) {
-        grid-column: 2;
-        grid-row: 2;
-    }
-}
-
-/* 도면 확대 방법을 캡션에서 직접 안내 */
-.figure-enlarge-hint {
-    display: inline-block;
-    color: var(--color-accent);
-    white-space: nowrap;
-    font-size: 0.8rem;
-}
+.original-link { color: var(--project-accent); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.artifact-wbs { max-width: 800px; }
+.design-explanation { margin-bottom: 18px; background: var(--project-tint); border-color: transparent; }
+.design-explanation h3 { color: var(--project-accent); }

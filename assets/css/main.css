@@ -1478,3 +1478,39 @@
         grid-column: 1 / -1;
     }
 }
+
+/* Clear project evidence and compact summaries */
+.project-count-note {
+    font-size: .85rem;
+    color: var(--color-text-muted);
+    margin: -8px 0 18px;
+    text-align: center;
+}
+.project-card-metrics {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 6px;
+    margin-top: 12px;
+}
+.project-card-metrics > div {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 9px 11px;
+    background: #f1f5f6;
+    border-radius: 6px;
+    min-width: 0;
+}
+.project-card-metrics dd { font-size: 1.45rem; line-height: 1.35; font-weight: 800; color: #183044; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.project-card-metrics dt { font-size: .78rem; line-height: 1.45; color: #536777; }
+.project-flower .project-card-metrics > div { background: #eaf5f2; }
+.project-flower .project-card-metrics dd { color: #087d73; }
+.project-java .project-card-metrics > div { background: #edf4ee; }
+.project-java .project-card-metrics dd { color: #376a50; }
+.project-chimpiler .project-card-metrics > div { background: #f1eff7; }
+.project-chimpiler .project-card-metrics dd { color: #63538c; }
+@media (max-width: 480px) {
+    .project-card-metrics > div { padding: 7px 6px; }
+    .project-card-metrics dd { font-size: 1.25rem; }
+    .project-card-metrics dt { font-size: .72rem; }
+    .intro-actions .btn { white-space: normal; line-height: 1.25; }
+}
