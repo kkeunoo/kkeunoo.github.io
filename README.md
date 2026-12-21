@@ -6,7 +6,7 @@
 
 - [Portfolio Website](https://kkeunoo.github.io/)
 - [GitHub Profile](https://github.com/kkeunoo)
-- [전체 포트폴리오 PDF (42p)](./assets/documents/portfolio_all.pdf)
+- [전체 포트폴리오 PDF (20p)](./assets/documents/portfolio_all.pdf)
 
 ## 프로젝트 개요
 
@@ -209,7 +209,7 @@ GitHub Pages를 배포 플랫폼으로 사용합니다.
 
 ## 포트폴리오 PDF
 
-- [전체 포트폴리오 (42p)](./assets/documents/portfolio_all.pdf)
+- [전체 포트폴리오 (20p)](./assets/documents/portfolio_all.pdf)
 - [CHIMPILER (12p)](./assets/documents/chimpiler.pdf)
 - [JAVA (14p)](./assets/documents/java.pdf)
 - [FLOWER (16p)](./assets/documents/flower.pdf)
